@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111318">
+<meta name="description" content="Prévia da Venza: central de jogos de futebol virtual e marcação de confrontos X1.">
+<title>Venza | Seu próximo confronto</title>
+<style>
+:root{color-scheme:dark;--bg:#15181e;--rail:#101217;--surface:#1e222a;--raised:#252a34;--border:#343a46;--text:#f3f5f8;--muted:#a8b1bf;--blue:#3264ef;--cyan:#85dfd4}*{box-sizing:border-box}body{margin:0;font:14px/1.5 'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text)}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer;color:inherit}button:disabled{cursor:default;opacity:.45}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}[hidden]{display:none!important}button{border:0}h1,h2,h3,p{margin:0}h1{font-size:30px;line-height:1.2;letter-spacing:-.8px}h2{font-size:19px;letter-spacing:-.3px}h3{font-size:15px}small,.muted{color:var(--muted)}.skip{position:fixed;top:-90px;left:15px;background:white;color:black;padding:12px;z-index:50}.skip:focus{top:10px}.review{background:#0b0d10;border-bottom:1px solid #2b3038;padding:9px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;color:#b2bcc9}.review b{color:#d7e0ed;font-weight:500}.review span:last-child{color:#929cab}.shell{display:grid;grid-template-columns:222px minmax(0,1fr);min-height:calc(100vh - 37px)}.rail{background:var(--rail);border-right:1px solid #292e37;padding:32px 19px 22px;display:flex;flex-direction:column;gap:35px}.brand{display:block;background:none;text-align:left;padding:0 12px}.wordmark{font-size:30px;font-weight:850;font-style:italic;letter-spacing:1.3px;line-height:1}.brand small{display:block;font-size:9px;letter-spacing:.4px;margin-top:8px;color:#a3aeba}.brand-mark{color:var(--cyan)}.rail-label{font-size:10px;letter-spacing:1.6px;font-weight:600;color:#7e8899;padding:0 12px;margin-bottom:11px}.nav{display:grid;gap:6px}.nav button{display:flex;align-items:center;gap:12px;min-height:44px;padding:11px 13px;border-radius:4px;background:transparent;color:#b7c0ce;text-align:left}.nav button:hover{background:#1c212b;color:#fff}.nav button[aria-current=page]{background:#25365b;color:#dce6ff}.nav svg{width:19px;height:19px;flex-shrink:0}.rail-games{display:grid;gap:15px}.rail-game{display:flex;align-items:center;gap:11px;background:transparent;text-align:left;padding:0 12px;color:#c0c9d7;font-size:13px}.game-icon{display:grid;place-items:center;width:32px;height:36px;background:#304f46;color:#ddf5cd;font-size:16px;font-style:italic;font-weight:800}.game-icon.ef{background:#3b37a0;color:#eeef80}.rail-bottom{margin-top:auto;padding:16px 11px 0;border-top:1px solid #2c323c}.rail-bottom b{font-size:12px;font-weight:600;display:block}.rail-bottom p{font-size:11px;line-height:1.7;color:#8e99aa;margin-top:6px}.workspace{min-width:0}.topbar{min-height:83px;border-bottom:1px solid #2c323c;display:flex;align-items:center;padding:18px 36px;gap:25px;background:#171a20}.top-links{display:flex;gap:24px}.top-links button{background:none;padding:8px 0;color:#8e9aab;font-weight:600}.top-links button[aria-current=page]{color:#fff}.search{margin-left:auto;position:relative;max-width:260px;width:100%}.search svg{position:absolute;left:12px;top:11px;width:17px;height:17px;color:#8f9bab}.search input{width:100%;background:#242933;border:1px solid transparent;border-radius:4px;color:white;padding:9px 12px 9px 37px;font-size:12px}.search input::placeholder{color:#a3adbc}.profile{display:flex;align-items:center;gap:10px;flex-shrink:0;border-left:1px solid #353b45;padding-left:22px}.avatar{display:grid;place-items:center;width:35px;height:35px;background:#2c3c58;color:#d7e5fe;border:1px solid #4d6389;border-radius:4px;font-size:12px;font-weight:600}.profile strong{display:block;font-size:12px;font-weight:600}.profile small{display:block;font-size:10px;color:#9ca9bb}.online{display:inline-block;width:5px;height:5px;background:var(--cyan);border-radius:50%;margin-right:5px}.main{max-width:1510px;margin:0 auto;padding:32px 36px 24px;min-height:calc(100vh - 121px)}.page-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}.page-head p{color:var(--muted);margin-top:8px;font-size:13px}.eyebrow{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--cyan);font-weight:600;margin-bottom:9px}.quiet{font-size:11px;color:#8e9aab;white-space:nowrap}.home-layout{display:grid;grid-template-columns:minmax(0,1fr) 238px;gap:29px}.feature{display:grid;grid-template-columns:minmax(0,1fr) 41%;min-height:234px;background:#1b2c47;position:relative;overflow:hidden;border-radius:5px}.feature-content{padding:29px 27px;z-index:1}.feature h2{font-size:32px;line-height:1.13;letter-spacing:-1px;max-width:370px}.feature p{font-size:12px;line-height:1.7;color:#c0cce0;margin-top:12px;max-width:330px}.button{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:11px 18px;min-height:43px;border-radius:3px;font-size:12px;font-weight:600;background:#303744;border:1px solid #4a5260;color:#ecf2ff}.button:hover{background:#3b4453}.button.primary{background:var(--blue);border-color:var(--blue);color:#fff}.button.primary:hover{background:#4878fb}.feature .button{margin-top:22px}.arrow{font-size:18px;line-height:1}.feature-art{position:relative;display:flex;align-items:center;justify-content:center;background:#223d60;overflow:hidden}.feature-art:before{content:'';position:absolute;width:270px;height:350px;transform:rotate(25deg);border-left:60px solid #335581;border-right:1px solid #6587b5;left:15px;top:-50px}.feature-art b{font:italic 900 114px/.9 Arial,sans-serif;letter-spacing:-12px;color:#dae7ff;transform:rotate(-9deg);position:relative;margin-left:-13px}.feature-art small{position:absolute;bottom:20px;right:18px;letter-spacing:3px;font-size:8px;color:#bacce3}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:27px 0 14px}.section-head span{font-size:11px;color:#a5afbd}.games{display:grid;grid-template-columns:1fr 1fr;gap:18px}.game{min-width:0;display:block;padding:0;background:none;text-align:left;border-radius:5px;color:var(--text);overflow:hidden;border:1px solid #363e49}.game:hover{border-color:#8a9bb2}.cover{position:relative;display:flex;align-items:center;justify-content:center;min-height:226px;isolation:isolate;overflow:hidden}.cover.fc{background:#c5d3b4;color:#16352d}.cover.ef{background:#302b93;color:#f5f190}.cover .edition{position:absolute;left:17px;top:17px;font-size:9px;letter-spacing:2px;font-weight:600;z-index:2}.cover .mode{position:absolute;bottom:16px;left:17px;font-size:9px;letter-spacing:1.8px;font-weight:600}.pitch{position:absolute;width:240px;height:330px;right:-111px;top:15px;border:1px solid #315d444d;transform:rotate(26deg);z-index:-1}.pitch:before{content:'';position:absolute;left:-1px;top:42%;width:68px;height:88px;border:1px solid #315d4470;border-left:0;border-radius:0 80px 80px 0}.pitch:after{content:'';position:absolute;height:100%;left:50%;border-left:1px solid #315d4455}.cover.ef .pitch{transform:rotate(-25deg);border-color:#a79bed55;right:-77px;top:-70px}.cover.ef .pitch:before{border-color:#aca8ff66}.cover.ef .pitch:after{border-color:#aca8ff44}.cover-type{position:relative;text-align:center;margin-top:5px}.cover-type small{display:block;color:inherit;font-size:13px;letter-spacing:4px;font-weight:700}.cover-type strong{display:block;font-size:100px;font-style:italic;letter-spacing:-10px;line-height:1.05;font-weight:900;padding-right:10px}.cover.ef .cover-type strong{font-size:43px;letter-spacing:-2px;padding-right:0;font-style:normal}.cover.ef .cover-type small{font-size:12px;letter-spacing:7px;margin-bottom:15px}.game-info{display:flex;align-items:center;justify-content:space-between;padding:17px 16px;background:#20252e;gap:8px}.game-info strong{display:block;font-size:14px;font-weight:600}.game-info small{display:block;font-size:11px;margin-top:4px;color:#a9b3c4}.game-info .arrow{color:#bac7db}.tag-row{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}.tag{font-size:10px;padding:3px 7px;background:#303743;color:#bec8d6;border-radius:2px}.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px;padding-top:21px;border-top:1px solid #333a45}.how>div{display:flex;gap:10px}.how-number{font-size:12px;color:#8da6ce;padding-top:1px}.how strong{font-size:12px;font-weight:600;display:block}.how p{font-size:11px;line-height:1.65;color:#a4aebd;margin-top:4px}.aside-title{color:#d9e0eb;font-size:13px;font-weight:600;margin-bottom:18px}.activity-item{border-left:2px solid #445b7a;padding:0 0 0 13px;margin:0 0 24px}.activity-item strong{display:block;font-size:12px;font-weight:500}.activity-item p{font-size:11px;line-height:1.7;margin-top:7px;color:#a5afbf}.activity-item small{display:block;font-size:10px;color:#7f8ca0;margin-top:9px}.aside-divider{border-top:1px solid #343b46;margin:24px 0}.access{background:#202731;border-top:2px solid #73cec4;border-radius:0 0 4px 4px;padding:19px}.access>small{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#aebccd}.access h3{font-size:14px;margin-top:9px}.allowance{display:flex;gap:8px;align-items:baseline;margin-top:14px}.allowance b{font-size:37px;letter-spacing:-1px;line-height:1.1;color:#a8eee3}.allowance span{font-size:11px;color:#b2bece}.access p{font-size:11px;line-height:1.7;margin-top:12px;color:#acb9cb}.access .fine{border-top:1px solid #39434f;padding-top:12px;font-size:10px}.plan{margin-top:19px;padding:0 2px}.plan p{font-size:11px;color:#a6b1c1;line-height:1.8;margin-top:6px}.plan strong{font-size:12px;font-weight:500}.foot{margin-top:30px;padding-top:17px;border-top:1px solid #303743;display:flex;justify-content:space-between;gap:18px;font-size:10px;color:#8f9aab}.empty{grid-column:1/-1;border:1px dashed #465265;padding:30px;color:#acb8cb;font-size:13px}.breadcrumb{display:flex;align-items:center;gap:10px;color:#8e9aaf;font-size:11px;margin-bottom:21px}.breadcrumb button{background:none;color:#bdc9dc;padding:0}.duel-heading{display:flex;justify-content:space-between;align-items:center;gap:15px}.duel-heading p{color:#aeb9ca;font-size:12px;margin-top:8px}.duel-heading .tag{padding:6px 12px;font-size:12px}.steps{display:flex;gap:25px;border-bottom:1px solid #3a424e;margin:24px 0}.step{display:flex;gap:9px;align-items:center;font-size:11px;color:#8f9daf;padding:0 0 15px;border-bottom:2px solid transparent}.step b{font-size:11px;font-weight:500;color:#96a5ba}.step.current{color:#fff;border-color:#77dbcd}.step.current b{color:#8be9db}.step.done{color:#a6c2d2}.duel-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:26px}.form-panel{background:#1c2129;padding:25px;border:1px solid #343d49;border-radius:5px}.form-panel+.form-panel{margin-top:18px}.form-panel h2{font-size:17px}.form-panel .intro{color:#a7b4c8;font-size:12px;margin-top:8px;line-height:1.7}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.field{display:block;color:#b8c3d4;font-size:11px}.field select,.field input{width:100%;display:block;min-height:43px;padding:10px 11px;background:#131820;color:#f1f4f8;border:1px solid #465365;border-radius:3px;margin-top:7px}.platform-note{font-size:10px;line-height:1.7;color:#96a8bf;margin-top:13px}.radio{display:flex;align-items:flex-start;gap:12px;padding:16px 14px;margin-top:12px;border:1px solid #414d5e;border-radius:3px;cursor:pointer}.radio:has(input:checked){border-color:#7094b5;background:#223044}.radio input{margin:4px 0 0;accent-color:#84dace;flex-shrink:0}.radio strong{display:block;font-size:12px;font-weight:500}.radio small{display:block;font-size:11px;margin-top:4px;line-height:1.6;color:#adbacc}.check{display:flex;align-items:flex-start;gap:9px;font-size:11px;margin-top:20px;color:#bfcbdd;cursor:pointer}.check input{accent-color:#82ded2;margin-top:4px}.form-actions{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:24px}.form-actions small{font-size:10px;line-height:1.6;max-width:185px}.summary{background:#202731;border:1px solid #3c4858;padding:21px;border-radius:5px}.summary h2{font-size:16px}.versus{display:flex;align-items:center;justify-content:space-around;margin:24px 0}.person{text-align:center;font-size:11px}.person .avatar{margin:0 auto 9px;width:42px;height:42px}.person small{display:block;font-size:10px;margin-top:4px}.versus>b{font-size:12px;font-weight:500;color:#8e9db2}.definition{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:14px;font-size:11px}.definition span{color:#a6b4c7}.definition strong{font-weight:500;text-align:right}.summary-rule{font-size:11px;line-height:1.7;color:#c7d4e4;border-top:1px solid #3d4757;border-bottom:1px solid #3d4757;padding:14px 0;margin-top:18px}.summary .tariff{font-size:11px;color:#a4e5d9;margin-top:20px}.summary p{font-size:10px;line-height:1.7;color:#9eafc5;margin-top:8px}.help{font-size:11px;line-height:1.8;color:#a5b3c7;margin-top:18px;padding:0 2px}.help strong{display:block;font-size:11px;font-weight:500;color:#d4deed;margin-bottom:5px}.accepted{font-size:11px;line-height:1.7;border-left:2px solid #79d6c7;background:#203938;padding:12px 14px;color:#c6e9e1;margin-top:16px}.value-row{margin-top:20px}.value-row input{font-size:21px;font-weight:600}.rival-value{background:#141a22;border:1px solid #465365;border-radius:3px;margin-top:7px;min-height:54px;display:flex;align-items:center;padding:10px 13px;color:#d9e3f2;font-size:21px;font-weight:600}.suggestions-label{font-size:11px;margin:22px 0 10px;color:#b9c6d9}.suggestions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.suggestions button{border:1px solid #4b596d;background:#29323f;border-radius:3px;padding:16px 5px;font-size:17px}.suggestions button[aria-pressed=true]{background:#244341;border-color:#7ed8cb;color:#adf5e5}.agreement{font-size:11px;color:#9ce2d4;line-height:1.7;margin-top:16px;min-height:20px}.preview-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px;padding:12px 14px;background:#202832;border:1px dashed #4b5d75;border-radius:3px;color:#bbcbe0;font-size:11px}.preview-actions .button{min-height:35px;font-size:11px;padding:7px 12px}.feedback{font-size:11px;line-height:1.7;color:#d2deee;margin-top:15px}.error{color:#ffb4a9!important}.search-status{font-size:12px;color:#aebacf;margin-bottom:12px}.mobile-menu{display:none}
+@media(min-width:1450px){.cover{min-height:284px}.feature{min-height:260px}.feature-content{padding:33px}.feature h2{font-size:39px}.feature-art b{font-size:145px}}
+@media(max-width:1180px){.shell{grid-template-columns:188px minmax(0,1fr)}.rail{padding-left:12px;padding-right:12px}.brand{padding-left:10px}.wordmark{font-size:27px}.main{padding:27px 25px}.topbar{padding:17px 25px;gap:16px}.top-links{gap:15px}.profile-name{display:none}.profile{padding-left:16px}.home-layout{grid-template-columns:minmax(0,1fr) 202px;gap:20px}.feature-content{padding:25px 22px}.feature h2{font-size:29px}.feature-art b{font-size:97px}.cover{min-height:200px}.cover-type strong{font-size:82px}.cover.ef .cover-type strong{font-size:34px}.game-info{padding:14px 12px}.game-info strong{font-size:13px}.how{gap:13px}.duel-grid{grid-template-columns:minmax(0,1fr) 235px;gap:18px}.form-panel{padding:21px}.summary{padding:18px}.form-actions{align-items:stretch;flex-direction:column}.form-actions small{max-width:none}.steps{gap:20px}}
+@media(max-width:970px){.home-layout{grid-template-columns:1fr}.home-aside{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px}.home-aside .aside-divider{display:none}.plan{display:none}.feature{grid-template-columns:1fr 36%;min-height:220px}.feature-art b{font-size:115px}.cover{min-height:240px}.duel-grid{grid-template-columns:minmax(0,1fr)}.duel-aside{display:grid;grid-template-columns:1fr 1fr;gap:20px}.search{max-width:210px}.top-links{gap:12px}.top-links button{font-size:12px}.steps{justify-content:space-between;gap:12px}.summary-rule{margin-top:14px}.page-head h1{font-size:28px}}
+@media(max-width:700px){.review{padding:9px 16px;font-size:10px;gap:10px}.review span:last-child{display:none}.shell{grid-template-columns:1fr}.rail{padding:16px;gap:0;border-right:0;border-bottom:1px solid #323946;display:block}.brand{padding:0;display:inline-block}.wordmark{font-size:25px}.brand small{font-size:8px;margin-top:5px}.rail-label,.rail-games,.rail-bottom{display:none}.rail nav{display:flex;margin-top:18px;gap:6px}.nav button{flex:1;justify-content:center;min-height:42px;font-size:12px;padding:9px}.nav svg{width:16px;height:16px}.topbar{min-height:68px;padding:13px 16px;gap:12px}.top-links{display:none}.search{max-width:none;margin-left:0}.profile{padding-left:12px}.profile-name{display:block}.profile strong{font-size:11px}.profile small{font-size:9px}.main{padding:25px 16px 20px}.page-head{margin-bottom:20px;align-items:start}.page-head h1{font-size:26px}.page-head p{font-size:12px}.page-head .quiet{display:none}.feature{grid-template-columns:1fr 29%;min-height:229px}.feature-content{padding:25px 20px}.feature h2{font-size:28px;letter-spacing:-.8px}.feature p{font-size:11px}.feature-art b{font-size:92px;letter-spacing:-10px;margin-left:-33px}.feature-art:before{left:-30px}.feature-art small{display:none}.eyebrow{font-size:9px;letter-spacing:1.3px}.games{gap:12px}.cover{min-height:205px}.cover-type strong{font-size:82px}.cover.ef .cover-type strong{font-size:32px}.cover-type small{font-size:10px;letter-spacing:2px}.cover .edition{font-size:8px;left:12px;top:13px}.cover .mode{font-size:8px;left:12px;bottom:13px}.game-info{padding:13px 11px}.game-info strong{font-size:12px}.game-info small{font-size:10px}.tag{font-size:9px;padding:3px 6px}.game-info .arrow{display:none}.how{gap:13px}.how strong{font-size:11px}.how p{font-size:10px}.how-number{display:none}.home-aside{gap:18px}.activity-item{margin-bottom:18px}.access{padding:16px}.allowance b{font-size:33px}.access h3{font-size:13px}.foot{font-size:10px;line-height:1.7;flex-direction:column;gap:6px}.duel-heading h1{font-size:26px}.duel-heading p{font-size:11px}.steps{gap:6px;margin-top:23px}.step{font-size:10px;gap:5px;align-items:start}.step b{font-size:10px}.form-panel{padding:20px 16px}.fields{gap:12px}.radio{padding:14px 11px}.radio strong{font-size:12px}.radio small{font-size:11px}.check{font-size:11px}.duel-aside{gap:16px}.preview-actions{align-items:start;flex-direction:column}.field input,.field select{font-size:16px}.value-row input{font-size:21px}}
+@media(max-width:390px){.profile-name{display:none}.feature{grid-template-columns:1fr 23%}.feature h2{font-size:27px}.cover{min-height:180px}.cover.ef .cover-type strong{font-size:28px}.cover-type strong{font-size:72px}.game-info strong{font-size:11px}.tag-row{gap:4px}.home-aside,.duel-aside{grid-template-columns:1fr}.how{grid-template-columns:1fr;gap:13px}.how-number{display:block}.how p{font-size:11px}.how strong{font-size:12px}.steps .step{font-size:9px}.steps .step b{font-size:9px}.steps{gap:5px}}
+</style>
+<style>
+.flow-note{color:#b6c5d9;font-size:12px;line-height:1.8;margin-top:12px}
+.flow-note strong{color:#e5edf8;font-weight:500}
+.flow-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.agreement-list{display:grid;gap:14px;margin-top:21px}
+.agreement-list>div{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #374250;padding-bottom:12px;font-size:12px}
+.agreement-list dt{color:#a7b5c8}.agreement-list dd{margin:0;text-align:right;color:#e4edf9}
+.flow-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px;padding:15px 18px;background:#213736;border-left:2px solid #85dfd4;color:#caece6;font-size:12px}
+.status-label{display:inline-block;padding:4px 9px;background:#2b3c57;border-radius:3px;font-size:10px;color:#c8dbfa;white-space:nowrap}
+.flow-duel{display:flex;justify-content:center;align-items:center;gap:30px;padding:26px 10px;margin-top:20px;background:#151b24;border:1px solid #364456;border-radius:4px}
+.flow-player{text-align:center;font-size:12px}.flow-player .avatar{margin:0 auto 12px;width:48px;height:48px;font-size:15px}.flow-player small{display:block;margin-top:6px;font-size:10px;color:#9fb2cb}.flow-duel>b{font-size:18px;color:#a2b5cf;font-weight:500}
+.ready-state{color:#92e6ce!important}.room-instructions{padding-left:19px;margin:22px 0 0;font-size:12px;line-height:1.9;color:#b2c1d6}.room-instructions li+li{margin-top:9px}
+.simulation{border:1px dashed #526580;background:#1b2838;padding:16px;margin-top:20px;border-radius:4px}.simulation h3{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#a9bbd6;font-weight:500}.simulation p{color:#b2c3db;font-size:11px;line-height:1.8;margin-top:7px}.simulation .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.simulation .button{min-height:38px;font-size:11px;padding:9px 12px}
+.flow-score{display:grid;grid-template-columns:1fr 20px 1fr;align-items:center;gap:12px;margin-top:22px}.flow-score>b{color:#9bacc2;align-self:end;padding-bottom:13px;text-align:center;font-weight:400}.flow-score input{font-size:28px;text-align:center;padding:12px;min-width:0}.flow-score .field{text-align:center}
+.proof-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:13px}.file-field{margin-top:22px}.file-field input{border:1px dashed #546078;max-width:100%;width:100%;font-size:11px;padding:14px;background:#161d27;margin-top:9px;border-radius:3px}.file-field input::file-selector-button{background:#344258;color:#e3ebf7;border:0;border-radius:3px;padding:8px 10px;margin-right:12px;font-size:11px;cursor:pointer}
+.proof-preview{margin:17px 0 0;padding:14px;background:#131923;border:1px solid #3e4e64;border-radius:4px}.proof-preview img{display:block;max-width:100%;max-height:240px;margin:auto;object-fit:contain}.proof-preview figcaption{font-size:10px;line-height:1.8;color:#a5b7ce;margin-top:10px;overflow-wrap:anywhere}.sample-proof{padding:24px 16px;background:#203b53;text-align:center;color:#d6eafa;border:1px dashed #6f98b7}.sample-proof small{display:block;letter-spacing:1.5px;font-size:10px;color:#8ecbd5}.sample-proof strong{display:block;font-size:30px;margin-top:13px}.sample-proof p{font-size:11px;margin-top:8px}
+.flow-error{font-size:11px;line-height:1.8;color:#ffbcb2;margin-top:12px}.report-card{background:#151c26;border:1px solid #39475b;border-radius:3px;padding:18px}.report-card small{display:block;font-size:10px;color:#a3b4ce}.report-card strong{display:block;font-size:28px;margin-top:11px;letter-spacing:2px}.report-card p{font-size:10px;line-height:1.8;color:#abbcd4;margin-top:8px;overflow-wrap:anywhere}
+.field textarea{display:block;width:100%;min-height:94px;resize:vertical;background:#131820;color:#eff4fc;padding:11px;border:1px solid #465365;border-radius:3px;font:inherit;font-size:12px;line-height:1.7;margin-top:8px}
+.dispute-form{margin-top:23px}.dispute-form .button{margin-top:13px}.admin-simulation{background:#202a37}.admin-simulation .field{margin-top:15px}.admin-simulation .field select{font-size:12px}.admin-simulation .button{margin-top:15px}.resolution-reason{padding:14px;background:#182231;border-left:2px solid #718eaf;margin-top:20px;font-size:12px;color:#c4d2e7;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}
+.outcome-header{padding:25px 0;text-align:center;border-bottom:1px solid #394657;margin-bottom:20px}.outcome-header .eyebrow{margin-bottom:13px}.outcome-header h2{font-size:25px}.outcome-header strong{display:block;font-size:44px;letter-spacing:4px;margin:16px 0 10px}.outcome-header p{font-size:12px;color:#b5c3d7}
+.settlement-row{display:flex;justify-content:space-between;gap:15px;font-size:12px;padding:13px 0;border-bottom:1px solid #354355}.settlement-row span{color:#aebcd2}.settlement-row b{font-weight:500}.history{margin-top:20px}.history summary{font-size:12px;color:#bdcce0;cursor:pointer;padding:10px 0}.history ol{font-size:11px;line-height:1.8;color:#acbcd2;padding-left:20px}.history li+li{margin-top:8px}.resume-button{margin-top:13px;font-size:11px;min-height:36px;padding:8px 13px}.flow-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.value-feedback-row{margin-top:17px}.step[aria-current=step]{color:#fff;border-color:#77dbcd}.step[aria-current=step] b{color:#8be9db}
+@media(max-width:700px){.flow-grid{gap:10px}.flow-duel{gap:25px}.flow-score{gap:9px}.flow-score input{font-size:25px}.flow-banner{padding:14px;align-items:start;flex-direction:column}.flow-actions{flex-direction:column}.flow-actions .button{width:100%}.agreement-list>div{gap:14px}.agreement-list dd{max-width:65%}.outcome-header h2{font-size:23px}.simulation .actions{flex-direction:column}.simulation .actions .button{width:100%}.file-field input{font-size:11px;padding:10px}.report-card{padding:15px 12px}.report-card strong{font-size:24px}}
+@media(max-width:390px){.flow-grid{grid-template-columns:1fr}.steps{flex-wrap:wrap}.step{flex:1;min-width:28%}}
+
+</style>
+<style>
+.hub-page{min-width:0}.hub-feedback{font-size:12px;color:#a3dfd2;line-height:1.8;margin-bottom:15px}.hub-feedback:empty{display:none}.hub-rail-empty{font-size:11px;color:#8e9aac;line-height:1.7;padding:0 12px}.owned-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.owned-game{padding:24px;background:#1d242e;border:1px solid #394452;border-radius:5px}.owned-game-top{display:flex;align-items:center;gap:14px;margin-bottom:19px}.owned-game h2{font-size:19px}.owned-game-top p{font-size:11px;color:#aab8cc;margin-top:5px}.hub-badge{display:inline-block;background:#2d3b4f;padding:5px 9px;border-radius:3px;font-size:10px;color:#c9d8ed}.hub-badge.available{background:#23483f;color:#aae5cf}.hub-description{font-size:11px;line-height:1.8;color:#a7b8ce;margin-top:12px}.hub-link{background:transparent;padding:9px 0;text-align:left;color:#b4c8e6;font-size:11px}.hub-link:hover{text-decoration:underline}.hub-empty{padding:45px 28px;border:1px dashed #4a5a70;border-radius:5px;background:#1b222c}.hub-empty h2{font-size:23px}.hub-empty p{font-size:13px;line-height:1.8;max-width:550px;color:#aabbd2;margin:13px 0 23px}.hub-config-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}.hub-config-grid>.form-panel+.form-panel{margin-top:0}.hub-help{padding:24px;border-top:2px solid #639184;background:#1d2b2e}.hub-help h2{font-size:17px}.hub-help p{font-size:12px;line-height:1.9;color:#b2c5ca;margin-top:14px}.hub-options{margin-top:22px;border-top:1px solid #3a4759;padding-top:17px}.hub-options summary{cursor:pointer;font-size:12px;color:#c0cfe4}.hub-options .fields{grid-template-columns:1fr}.hub-game-actions{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}.hub-ad-status{padding:15px;background:#17252d;border:1px solid #37505c;margin-top:18px;border-radius:3px}.hub-ad-status p{font-size:11px;color:#b4c6d8;line-height:1.8;margin-top:10px}.hub-ad-status .button{margin-top:12px}.hub-current-game{font-size:12px;color:#bdd0eb;margin-bottom:20px}.hub-tabs{display:flex;gap:18px;border-bottom:1px solid #3b485b;margin-bottom:22px}.hub-tabs button{background:transparent;color:#a5b7cf;font-size:12px;padding:11px 0 14px;border-bottom:2px solid transparent}.hub-tabs button[aria-pressed=true]{color:#e9f2ff;border-bottom-color:#84dfcf}.hub-candidates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}.hub-candidate{padding:20px;background:#1d252f;border:1px solid #39495e;border-radius:4px}.hub-candidate-person{display:flex;align-items:center;gap:11px}.hub-candidate h3{font-size:14px}.hub-candidate-person p{font-size:10px;line-height:1.7;color:#a5b9d3;margin-top:6px}.hub-candidate .hub-badge{margin-top:12px}.hub-candidate .button{font-size:11px;padding:10px 12px}.hub-search{display:flex;align-items:end;gap:12px;max-width:620px}.hub-search .field{flex:1}.hub-search input{font-size:14px}.hub-schedule{margin-top:25px;max-width:740px;border-top:2px solid #6db5a9}.hub-schedule form{margin-top:20px}.hub-schedule .field{max-width:400px}.hub-schedule .field input{font-size:16px}.hub-schedule form>.button{margin-top:15px}.hub-proposed-time{font-size:28px;letter-spacing:-.5px;margin:20px 0;color:#d3f0e8}.hub-proposed-time small{font-size:11px;color:#a7bcd2;display:block;margin-top:8px;letter-spacing:0}.hub-config-grid .simulation>.button{margin-top:14px;width:100%}.hub-page input{min-width:0}.hub-page .simulation .actions{margin-top:12px}.hub-page .form-panel h2[tabindex]{scroll-margin-top:20px}.hub-schedule .intro{overflow-wrap:anywhere}
+@media(max-width:1100px){.hub-config-grid{grid-template-columns:1fr}.hub-config-grid>.form-panel+.form-panel{margin-top:0}.owned-games,.hub-candidates{grid-template-columns:1fr}.hub-tabs{gap:15px}.owned-game .flow-actions{gap:8px}}
+@media(max-width:700px){.hub-tabs{gap:10px;flex-wrap:wrap}.hub-tabs button{font-size:11px}.owned-game{padding:20px}.hub-search{align-items:stretch;flex-direction:column}.hub-game-actions{align-items:start;flex-direction:column}.hub-proposed-time{font-size:25px}.hub-schedule{padding:20px 16px}.hub-page .fields{grid-template-columns:1fr}.hub-help{padding:20px}.hub-candidate{padding:18px}.hub-candidate-person p{font-size:11px}.hub-empty{padding:28px 21px}.hub-candidate .flow-actions .button{width:100%}.hub-schedule .field input,.hub-page .field select{font-size:16px}}
+
+</style>
+<meta name="robots" content="noindex,nofollow,noarchive">
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="review"><b>PRÉVIA PARA APROVAÇÃO · VENZA</b><span>Confronto completo · Dados reiniciam ao recarregar</span></div>
+<div class="shell">
+  <aside class="rail" aria-label="Menu da Venza">
+    <button class="brand" data-page="home" aria-label="Venza, central de jogos"><span class="wordmark">VENZA<span class="brand-mark">.</span></span><small>Competitividade Sem Fronteiras</small></button>
+    <div><div class="rail-label">SEU ESPAÇO</div><nav class="nav" aria-label="Navegação principal">
+      <button data-page="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Central de jogos</button>
+      <button data-page="mygames"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m4 4 16 16M4 20 20 4M4 4v6m0-6h6M20 4v6m0-6h-6M3 17l4 4m10 0 4-4"/></svg>Seus jogos</button>
+    </nav></div>
+    <div><div class="rail-label">SEUS JOGOS</div><div class="rail-games"><button class="rail-game" data-game="EA SPORTS FC"><span class="game-icon" aria-hidden="true">FC</span>EA SPORTS FC</button><button class="rail-game" data-game="eFootball"><span class="game-icon ef" aria-hidden="true">e</span>eFootball</button></div></div>
+    <div class="rail-bottom"><b>Seu jogo. Suas regras.</b><p>Disputas X1 de futebol virtual.<br>18+ · Jogue com responsabilidade.</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><nav class="top-links" aria-label="Atalhos"><button data-page="home" aria-current="page">Central de jogos</button><button data-page="mygames">Seus jogos</button></nav><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="game-search" type="search" aria-label="Buscar jogo na central de jogos" placeholder="Buscar um jogo" autocomplete="off"></label><div class="profile"><span class="avatar" aria-hidden="true">MT</span><div class="profile-name"><strong>Matheus</strong><small><span class="online" aria-hidden="true"></span>Conta de demonstração</small></div></div></header>
+    <main class="main" id="main" tabindex="-1">
+      <section id="home-page" aria-labelledby="home-title">
+        <div class="page-head"><div><h1 id="home-title" tabindex="-1">Central de jogos</h1><p>Escolha o jogo. O próximo confronto é seu.</p></div><span class="quiet">FUTEBOL VIRTUAL / X1</span></div>
+        <div class="home-layout"><div>
+          <section class="feature" aria-labelledby="feature-title"><div class="feature-content"><div class="eyebrow">Futebol virtual, frente a frente</div><h2 id="feature-title">O campo muda.<br>A disputa continua.</h2><p>Configure seus jogos, encontre um rival ou publique quando você quer jogar.</p><button class="button primary" data-page="mygames">Configurar meus jogos <span class="arrow" aria-hidden="true">↗</span></button></div><div class="feature-art" aria-hidden="true"><b>X1</b><small>PLAY YOUR WAY</small></div></section>
+          <div class="section-head"><h2>Jogos disponíveis</h2><span id="game-count">2 jogos disponíveis na prévia</span></div>
+          <p id="search-status" class="search-status" role="status" hidden></p>
+          <div class="games" id="games">
+            <button class="game" data-game="EA SPORTS FC" aria-label="Escolher EA SPORTS FC na Central de jogos"><div class="cover fc"><span class="edition">FUTEBOL VIRTUAL</span><div class="pitch" aria-hidden="true"></div><div class="cover-type"><small>EA SPORTS</small><strong>FC</strong></div><span class="mode">SEU JOGO. SUAS REGRAS.</span></div><div class="game-info"><div><strong>EA SPORTS FC</strong><small>Edições 2026 e 2027</small><div class="tag-row"><span class="tag">X1</span><span class="tag">Configuração rápida</span></div></div><span class="arrow" aria-hidden="true">↗</span></div></button>
+            <button class="game" data-game="eFootball" aria-label="Escolher eFootball na Central de jogos"><div class="cover ef"><span class="edition">FUTEBOL VIRTUAL</span><div class="pitch" aria-hidden="true"></div><div class="cover-type"><small>ENTRE EM CAMPO</small><strong>eFootball</strong></div><span class="mode">A PRÓXIMA PARTIDA É SUA.</span></div><div class="game-info"><div><strong>eFootball</strong><small>Atualizado na última versão</small><div class="tag-row"><span class="tag">X1</span><span class="tag">Configuração rápida</span></div></div><span class="arrow" aria-hidden="true">↗</span></div></button>
+            <p class="empty" id="empty-games" hidden>Nenhum jogo encontrado. Tente “FC” ou “eFootball”.</p>
+          </div>
+          <div class="how"><div><span class="how-number">01</span><div><strong>Escolha seu jogo</strong><p>Mesma versão e plataforma do seu adversário.</p></div></div><div><span class="how-number">02</span><div><strong>Combine a disputa</strong><p>Regra de empate primeiro. Valores depois.</p></div></div><div><span class="how-number">03</span><div><strong>Jogue e comprove</strong><p>Os dois enviam o resultado da partida.</p></div></div></div>
+        </div><aside class="home-aside" aria-label="Atividade e acesso"><div><h2 class="aside-title">Sua atividade</h2><div class="activity-item"><strong id="activity-title">Tudo pronto para começar</strong><p id="activity-description">Nenhum confronto em andamento. Escolha um jogo da central de jogos para preparar sua primeira disputa.</p><small id="activity-status">Nesta prévia</small></div><div class="aside-divider"></div><h2 class="aside-title">Antes de entrar em campo</h2><div class="activity-item"><strong>As regras vêm primeiro</strong><p>A regra de empate precisa do aceite dos dois antes da negociação dos valores.</p></div></div><div><section class="access"><small>Seu acesso</small><h3>Boas-vindas à Venza</h3><div class="allowance"><b>10</b><span>partidas sem tarifa</span></div><p>Suas primeiras partidas são isentas da tarifa de serviço da Venza.</p><p class="fine">O valor da disputa é separado da tarifa. Franquia ilustrativa nesta prévia.</p></section><div class="plan"><strong>Para quem joga com frequência</strong><p>Pacote mensal: 20 partidas sem comissão. Condições em definição.</p></div></div></aside></div>
+      </section>
+      <section id="duel-page" aria-labelledby="duel-title" hidden>
+        <div class="breadcrumb"><button data-page="home">Central de jogos</button><span aria-hidden="true">/</span><span>Marcar confronto</span></div>
+        <div class="duel-heading"><div><div class="eyebrow">Prepare seu próximo confronto</div><h1 id="duel-title" tabindex="-1">Marcar confronto</h1><p>Primeiro as regras. Depois, um valor que faça sentido para os dois.</p></div><span class="tag">X1</span></div>
+        <div class="steps" aria-label="Etapas do confronto"><div class="step done"><b>01</b> Jogo</div><div class="step current" id="rule-step" aria-current="step"><b>02</b> Regra de empate</div><div class="step" id="value-step"><b>03</b> Valores</div><div class="step"><b>04</b> Confirmação</div></div>
+        <div class="duel-grid"><div>
+          <section class="form-panel"><h2>Configuração da partida</h2><div class="fields"><label class="field">Jogo<select id="duel-game"><option>EA SPORTS FC</option><option>eFootball</option></select></label><label class="field">Versão<select id="duel-version"><option>EA SPORTS FC 2027</option><option>EA SPORTS FC 2026</option></select></label></div><p class="platform-note"><span class="online" aria-hidden="true"></span>PlayStation · Mesma versão e plataforma do adversário. Combinação ilustrativa.</p></section>
+          <section class="form-panel" id="rules-form" aria-labelledby="rules-title"><h2 id="rules-title">Se a partida empatar?</h2><p class="intro">A regra precisa do aceite dos dois. Só depois os valores entram em jogo.</p>
+            <label class="radio"><input type="radio" name="draw" value="none" checked><span><strong>Empate sem vencedor</strong><small>Nenhum jogador vence. A Venza não cobra comissão.</small></span></label>
+            <label class="radio"><input type="radio" name="draw" value="me"><span><strong>O empate conta como minha vitória</strong><small>Aplicam-se as regras normais de cobrança e isenção.</small></span></label>
+            <label class="radio"><input type="radio" name="draw" value="rival"><span><strong>O empate conta como vitória do adversário</strong><small>Aplicam-se as regras normais de cobrança e isenção.</small></span></label>
+            <label class="check"><input type="checkbox" id="rule-consent">Li e concordo com a regra escolhida para este confronto.</label>
+            <div class="form-actions"><small id="rival-status" role="status">Adversário aguardando sua proposta.</small><button class="button primary" id="send-rule" disabled>Enviar regra para aceite <span class="arrow" aria-hidden="true">→</span></button></div>
+            <div class="preview-actions" id="simulate-rule" hidden><span>Prévia: proposta enviada ao adversário fictício.</span><button class="button" id="accept-rule">Simular aceite do adversário</button></div>
+          </section>
+          <section class="form-panel" id="values-form" aria-labelledby="values-title" hidden><h2 id="values-title" tabindex="-1">Qual será o valor da disputa?</h2><div class="accepted" id="accepted-rule">Regra aceita pelos dois.</div>
+            <div class="fields value-row"><label class="field">Sua proposta (R$)<input id="proposal" type="number" min="1" max="10000" step="0.01" value="30" inputmode="decimal" aria-describedby="proposal-note"></label><div class="field">Proposta do adversário<div class="rival-value">R$ 70,00</div></div></div><p id="proposal-note" class="platform-note">Valores de demonstração, entre R$ 1 e R$ 10.000 por jogador.</p>
+            <p class="suggestions-label">Opções para vocês avaliarem</p><div class="suggestions" aria-label="Valores ilustrativos por jogador"><button data-value="40" aria-pressed="false">R$ 40</button><button data-value="50" aria-pressed="false">R$ 50</button><button data-value="60" aria-pressed="false">R$ 60</button></div>
+            <p class="agreement" id="agreement" role="status">Ajuste sua proposta ou escolha uma das opções.</p><div class="form-actions"><button class="button" id="back-rules">Rever regra de empate</button><button class="button primary" id="propose-value">Propor este valor <span class="arrow" aria-hidden="true">→</span></button></div><p class="feedback" id="value-feedback" role="status" hidden></p>
+          </section>
+        </div><aside class="duel-aside" aria-label="Resumo do confronto"><section class="summary"><h2>Seu confronto</h2><div class="versus"><div class="person"><div class="avatar" aria-hidden="true">MT</div>Você<small id="summary-platform">Plataforma a configurar</small></div><b>VS</b><div class="person"><div class="avatar" aria-hidden="true">J2</div><span id="summary-opponent">Adversário a escolher</span><small>Simulado</small></div></div><div class="definition"><span>Jogo</span><strong id="summary-game">EA SPORTS FC</strong></div><div class="definition"><span>Versão</span><strong id="summary-version">EA SPORTS FC 2027</strong></div><div class="summary-rule" id="summary-rule">Empate sem vencedor.</div><div class="definition"><span>Por jogador</span><strong id="summary-value">A combinar</strong></div><div class="definition"><span>Pote da disputa</span><strong id="summary-pot">A combinar</strong></div><div class="tariff">Tarifa Venza: isenta nesta prévia</div><p>10 partidas iniciais sem tarifa de serviço. Nenhum valor é cobrado ou reservado.</p></section><div class="help"><strong>Resultado com comprovação</strong>Os dois informam o resultado. Em caso de divergência, a equipe revisa os comprovantes.<br><br><strong>Um acordo antes da partida</strong>Regra e valor precisam do aceite dos dois. As sugestões exibidas são ilustrativas.<br><br>18+ · Participação exclusiva para maiores de 18 anos.</div></aside></div>
+      </section>
+      <footer class="foot"><span>VENZA · Competitividade Sem Fronteiras</span><span>Prévia visual · Sem partidas reais ou movimentação financeira</span></footer>
+    </main>
+  </div>
+</div>
+<script>
+/* Transições do protótipo. Nenhum evento movimenta dinheiro ou acessa serviços. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.VenzaDuel = api;
+})(typeof globalThis === 'object' ? globalThis : this, function () {
+  'use strict';
+  const games = ['EA SPORTS FC', 'eFootball'];
+  const versionsFor = game => game === 'EA SPORTS FC' ? ['EA SPORTS FC 2027', 'EA SPORTS FC 2026'] : game === 'eFootball' ? ['Última versão'] : [];
+  const draws = ['none', 'me', 'rival'];
+  function createDuel(config = {}) {
+    const game = games.includes(config.game) ? config.game : games[0];
+    const versions = versionsFor(game);
+    return {
+      id: config.id || 'DEMO-001', game,
+      version: versions.includes(config.version) ? config.version : versions[0],
+      draw: draws.includes(config.draw) ? config.draw : 'none', phase: 'rules',
+      consent: false, ruleSent: false, valueCents: 3000, valueSent: false,
+      confirmed: false, ownReady: false, rivalReady: false,
+      ownReport: null, rivalReport: null, note: '', decision: null, settlement: null,
+      events: ['Confronto de demonstração preparado.']
+    };
+  }
+  function parseCents(value) {
+    const raw = String(value).trim();
+    if (!/^\d+(?:[.,]\d{1,2})?$/.test(raw)) return null;
+    const [whole, fraction = ''] = raw.replace(',', '.').split('.');
+    const cents = Number(whole) * 100 + Number(fraction.padEnd(2, '0'));
+    return Number.isSafeInteger(cents) && cents >= 100 && cents <= 1000000 ? cents : null;
+  }
+  const validScore = score => score && Number.isInteger(score.me) && Number.isInteger(score.rival) &&
+    score.me >= 0 && score.me <= 99 && score.rival >= 0 && score.rival <= 99;
+  function settlementFor(state, score, cancelled = false) {
+    const winner = cancelled ? 'cancelled' : score.me > score.rival ? 'me' : score.me < score.rival ? 'rival' : state.draw;
+    const refund = winner === 'none' || winner === 'cancelled';
+    return {
+      winner, potCents: state.valueCents * 2, commissionCents: 0,
+      meCents: refund ? state.valueCents : winner === 'me' ? state.valueCents * 2 : 0,
+      rivalCents: refund ? state.valueCents : winner === 'rival' ? state.valueCents * 2 : 0,
+      illustrative: true
+    };
+  }
+  const next = (state, changes, message) => ({ ...state, ...changes, events: [...state.events, message] });
+  function transition(state, event) {
+    const editable = state.phase === 'rules' || state.phase === 'values';
+    switch (event.type) {
+      case 'CONFIGURE': {
+        if (!editable) return state;
+        const game = event.game === undefined ? state.game : event.game;
+        const versions = versionsFor(game);
+        const version = event.version === undefined ? (game === state.game ? state.version : versions[0]) : event.version;
+        const draw = event.draw === undefined ? state.draw : event.draw;
+        if (!games.includes(game) || !versions.includes(version) || !draws.includes(draw)) return state;
+        if (game === state.game && version === state.version && draw === state.draw) return state;
+        return next(state, { game, version, draw, phase: 'rules', consent: false, ruleSent: false, valueSent: false },
+          'Configuração alterada; os dois precisam aceitar o novo acordo.');
+      }
+      case 'CONSENT_RULE':
+        if (state.phase !== 'rules') return state;
+        return { ...state, consent: Boolean(event.value), ruleSent: event.value ? state.ruleSent : false };
+      case 'SEND_RULE':
+        if (state.phase !== 'rules' || !state.consent || state.ruleSent) return state;
+        return next(state, { ruleSent: true }, 'Regra de empate enviada.');
+      case 'ACCEPT_RULE':
+        if (state.phase !== 'rules' || !state.ruleSent || !state.consent) return state;
+        return next(state, { phase: 'values' }, 'Adversário simulado aceitou a regra de empate.');
+      case 'REVIEW_RULE':
+        if (!['values', 'confirmation'].includes(state.phase)) return state;
+        return next(state, { phase: 'rules', consent: false, ruleSent: false, valueSent: false, confirmed: false },
+          'Acordo reaberto; aceites anteriores invalidados.');
+      case 'SET_VALUE':
+        if (state.phase !== 'values') return state;
+        return { ...state, valueCents: parseCents(event.value), valueSent: false };
+      case 'SEND_VALUE':
+        if (state.phase !== 'values' || state.valueCents === null || state.valueSent) return state;
+        return next(state, { valueSent: true }, 'Proposta de valor enviada.');
+      case 'ACCEPT_VALUE':
+        if (state.phase !== 'values' || !state.valueSent || state.valueCents === null) return state;
+        return next(state, { phase: 'confirmation' }, 'Adversário simulado aceitou o valor por jogador.');
+      case 'EXPIRE':
+        if (!(state.phase === 'rules' && state.ruleSent) && !(state.phase === 'values' && state.valueSent)) return state;
+        return next(state, { phase: 'expired', consent: false, ruleSent: false, valueSent: false },
+          'Prazo de aceite expirado na simulação. Nenhum valor reservado.');
+      case 'CONFIRM':
+        if (state.phase !== 'confirmation' || event.agreed !== true) return state;
+        return next(state, { phase: 'room', confirmed: true }, 'Acordo confirmado; sala demonstrativa aberta.');
+      case 'READY': {
+        if (state.phase !== 'room' || !['me', 'rival'].includes(event.player)) return state;
+        const key = event.player === 'me' ? 'ownReady' : 'rivalReady';
+        if (state[key]) return state;
+        return next(state, { [key]: true }, event.player === 'me' ? 'Você confirmou que está pronto.' : 'Adversário simulado confirmou que está pronto.');
+      }
+      case 'FINISH_PLAY':
+        if (state.phase !== 'room' || !state.ownReady || !state.rivalReady) return state;
+        return next(state, { phase: 'result' }, 'Partida encerrada na simulação; aguardando resultado.');
+      case 'REPORT_RESULT': {
+        if (state.phase !== 'result' || !validScore(event.score) || !event.evidence ||
+            !['example', 'local'].includes(event.evidence.kind) || !event.evidence.name) return state;
+        return next(state, { phase: 'review', ownReport: {
+          score: { me: event.score.me, rival: event.score.rival },
+          evidence: { kind: event.evidence.kind, name: String(event.evidence.name).slice(0, 200) }
+        } }, 'Seu placar e a referência do comprovante foram registrados nesta aba.');
+      }
+      case 'RIVAL_RESULT': {
+        if (state.phase !== 'review' || !validScore(event.score)) return state;
+        const own = state.ownReport.score;
+        const rivalReport = { score: { me: event.score.me, rival: event.score.rival }, evidence: 'Comprovante do adversário simulado' };
+        if (own.me !== event.score.me || own.rival !== event.score.rival) {
+          return next(state, { phase: 'dispute', rivalReport }, 'Placares divergentes; conclusão suspensa para análise.');
+        }
+        return next(state, { phase: 'completed', rivalReport, settlement: settlementFor(state, own),
+          decision: { source: 'consensus', score: own } }, 'Placares coincidem; resultado demonstrativo concluído uma única vez.');
+      }
+      case 'SUBMIT_NOTE': {
+        const note = String(event.note || '').trim();
+        if (state.phase !== 'dispute' || note.length < 10 || note.length > 500 || state.note) return state;
+        return next(state, { note }, 'Seu relato foi anexado à contestação demonstrativa.');
+      }
+      case 'RESOLVE_DISPUTE': {
+        const reason = String(event.reason || '').trim();
+        if (state.phase !== 'dispute' || !['own', 'rival', 'cancel'].includes(event.choice) || reason.length < 10 || reason.length > 500) return state;
+        const cancelled = event.choice === 'cancel';
+        const score = cancelled ? null : event.choice === 'own' ? state.ownReport.score : state.rivalReport.score;
+        return next(state, { phase: 'completed', settlement: settlementFor(state, score, cancelled),
+          decision: { source: 'admin-demo', score, reason, choice: event.choice } },
+          cancelled ? 'Decisão administrativa simulada: confronto anulado.' : 'Decisão administrativa simulada: resultado definido com justificativa.');
+      }
+      default: return state;
+    }
+  }
+  return { createDuel, parseCents, validScore, transition, versionsFor };
+});
+
+</script>
+<script>
+(function (root, factory) {
+  const api = factory(typeof module === 'object' && module.exports ? require('./duel-model') : root.VenzaDuel);
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.VenzaMatchmaker = api;
+})(typeof globalThis === 'object' ? globalThis : this, function (duels) {
+  'use strict';
+  const catalog = [
+    { id: 'fc', name: 'EA SPORTS FC', description: 'Edições 2026 e 2027' },
+    { id: 'efootball', name: 'eFootball', description: 'Atualizado na última versão' }
+  ];
+  const platforms = ['PlayStation 5', 'Xbox Series X|S', 'PC'];
+  const gameById = id => catalog.find(game => game.id === id);
+  const versionsFor = id => duels.versionsFor(gameById(id)?.name);
+  const users = [
+    { id: 'bruno', nickname: 'bruno_demo', email: 'bruno@example.com', games: [{ id: 'fc', platform: 'PlayStation 5', version: 'EA SPORTS FC 2027' }, { id: 'efootball', platform: 'PlayStation 5', version: 'Última versão' }] },
+    { id: 'livia', nickname: 'livia_demo', email: 'livia@example.com', games: [{ id: 'fc', platform: 'PlayStation 5', version: 'EA SPORTS FC 2027' }, { id: 'efootball', platform: 'PlayStation 5', version: 'Última versão' }] },
+    { id: 'rafa', nickname: 'rafa_demo', email: 'rafa@example.com', games: [{ id: 'fc', platform: 'PC', version: 'EA SPORTS FC 2026' }, { id: 'efootball', platform: 'PC', version: 'Última versão' }] },
+    { id: 'leo', nickname: 'leo_demo', email: 'leo@example.com', games: [{ id: 'fc', platform: 'Xbox Series X|S', version: 'EA SPORTS FC 2027' }] }
+  ];
+  const userById = id => users.find(user => user.id === id);
+  const future = (time, now) => Number.isSafeInteger(time) && time >= now && time <= now + 90 * 86400000;
+  function createHub(now = Date.now()) {
+    const hour = Math.ceil((now + 3600000) / 60000) * 60000;
+    return {
+      configs: {}, rivalIds: ['bruno'], ownAds: {}, selection: null, proposal: null, serial: 0,
+      ads: [
+        { id: 'fc-livia', gameId: 'fc', userId: 'livia', start: hour, end: hour + 3600000, allowCounter: false },
+        { id: 'fc-bruno', gameId: 'fc', userId: 'bruno', start: hour + 7200000, end: hour + 10800000, allowCounter: true },
+        { id: 'ef-bruno', gameId: 'efootball', userId: 'bruno', start: hour, end: hour + 3600000, allowCounter: true },
+        { id: 'ef-rafa', gameId: 'efootball', userId: 'rafa', start: hour, end: hour + 3600000, allowCounter: false }
+      ]
+    };
+  }
+  function compatible(state, gameId, userId) {
+    const config = state.configs[gameId];
+    return Boolean(config && userById(userId)?.games.some(game => game.id === gameId && game.platform === config.platform && game.version === config.version));
+  }
+  function searchUsers(query) {
+    const term = String(query || '').trim().toLowerCase();
+    if (term.length < 2) return [];
+    return users.filter(user => term.includes('@') ? user.email.toLowerCase() === term : user.nickname.toLowerCase().includes(term));
+  }
+  const adActive = (ad, now) => Boolean(ad && ad.active !== false && ad.end > now);
+  function schedulingError(state, time, now) {
+    const selected = state.selection;
+    if (!selected || !compatible(state, selected.gameId, selected.userId)) return 'Escolha um jogador com a mesma edição e plataforma desta prévia.';
+    if (!future(time, now)) return 'Escolha um horário futuro, até 90 dias a partir de agora.';
+    if (selected.adId) {
+      const ad = state.ads.find(item => item.id === selected.adId);
+      if (!adActive(ad, now)) return 'Este anúncio de disponibilidade expirou.';
+      if (!ad.allowCounter && (time < Math.max(ad.start, now) || time > ad.end)) return 'Este jogador não aceita outro horário. Escolha dentro da faixa anunciada.';
+    }
+    return '';
+  }
+  function transition(state, event, now = Date.now()) {
+    switch (event.type) {
+      case 'SAVE_CONFIG': {
+        const config = event.config || {};
+        if (!gameById(event.gameId) || !platforms.includes(config.platform) || !versionsFor(event.gameId).includes(config.version)) return state;
+        const valueCents = config.value === '' || config.value === undefined ? null : duels.parseCents(config.value);
+        if (config.value !== '' && config.value !== undefined && valueCents === null) return state;
+        const previous = state.configs[event.gameId];
+        const changed = previous && (previous.platform !== config.platform || previous.version !== config.version);
+        const ownAds = { ...state.ownAds };
+        if (changed) delete ownAds[event.gameId];
+        return { ...state, configs: { ...state.configs, [event.gameId]: {
+          platform: config.platform, version: config.version, gameNickname: String(config.gameNickname || '').trim().slice(0, 40),
+          draw: ['none', 'me', 'rival'].includes(config.draw) ? config.draw : 'none', valueCents
+        } }, ownAds, selection: null, proposal: null };
+      }
+      case 'SAVE_RIVAL':
+        return !userById(event.userId) || state.rivalIds.includes(event.userId) ? state : { ...state, rivalIds: [...state.rivalIds, event.userId] };
+      case 'REMOVE_RIVAL':
+        return { ...state, rivalIds: state.rivalIds.filter(id => id !== event.userId) };
+      case 'PUBLISH_AD': {
+        if (!state.configs[event.gameId] || !future(event.start, now) || !future(event.end, now) || event.end <= event.start || event.end - event.start > 86400000) return state;
+        return { ...state, ownAds: { ...state.ownAds, [event.gameId]: {
+          gameId: event.gameId, start: event.start, end: event.end, allowCounter: Boolean(event.allowCounter), active: true
+        } }, proposal: state.proposal?.ownAd && state.proposal.gameId === event.gameId ? null : state.proposal };
+      }
+      case 'PAUSE_AD': {
+        if (!state.ownAds[event.gameId]) return state;
+        return { ...state, ownAds: { ...state.ownAds, [event.gameId]: { ...state.ownAds[event.gameId], active: false } },
+          proposal: state.proposal?.ownAd && state.proposal.gameId === event.gameId ? null : state.proposal };
+      }
+      case 'CLEAR_SELECTION': return { ...state, selection: null, proposal: null };
+      case 'SELECT_USER': {
+        if (!compatible(state, event.gameId, event.userId)) return state;
+        const ad = event.adId ? state.ads.find(item => item.id === event.adId) : null;
+        if (event.adId && (!adActive(ad, now) || ad.userId !== event.userId || ad.gameId !== event.gameId)) return state;
+        return { ...state, selection: { gameId: event.gameId, userId: event.userId, adId: ad?.id || null }, proposal: null };
+      }
+      case 'SEND_SCHEDULE': {
+        if (state.proposal?.status === 'pending' || schedulingError(state, event.time, now)) return state;
+        const selection = state.selection;
+        const ad = state.ads.find(item => item.id === selection.adId);
+        return { ...state, serial: state.serial + 1, proposal: {
+          id: 'AGENDA-' + (state.serial + 1), gameId: selection.gameId, userId: selection.userId, adId: selection.adId,
+          ownAd: false, time: event.time, lastProposer: 'me', status: 'pending', counter: Boolean(ad && (event.time < ad.start || event.time > ad.end))
+        } };
+      }
+      case 'RECEIVE_COUNTER': {
+        const ad = state.ownAds[event.gameId];
+        if (!adActive(ad, now) || !ad.allowCounter || !compatible(state, event.gameId, event.userId) || !future(event.time, now) || state.proposal?.status === 'pending') return state;
+        return { ...state, serial: state.serial + 1, selection: { gameId: event.gameId, userId: event.userId, adId: null }, proposal: {
+          id: 'AGENDA-' + (state.serial + 1), gameId: event.gameId, userId: event.userId, adId: null, ownAd: true,
+          time: event.time, lastProposer: 'rival', status: 'pending', counter: true
+        } };
+      }
+      case 'COUNTER_SCHEDULE': {
+        const p = state.proposal;
+        if (!p || p.status !== 'pending' || !['me', 'rival'].includes(event.actor) || event.actor === p.lastProposer || !future(event.time, now)) return state;
+        if (p.ownAd) {
+          const ad = state.ownAds[p.gameId];
+          if (!adActive(ad, now) || event.actor === 'rival' && !ad.allowCounter) return state;
+        } else if (p.adId) {
+          const ad = state.ads.find(item => item.id === p.adId);
+          if (!adActive(ad, now) || event.actor === 'me' && !ad.allowCounter) return state;
+        }
+        return { ...state, proposal: { ...p, time: event.time, lastProposer: event.actor, counter: true } };
+      }
+      case 'ACCEPT_SCHEDULE': {
+        const p = state.proposal;
+        if (!p || p.status !== 'pending' || !['me', 'rival'].includes(event.actor) || p.lastProposer === event.actor || !future(p.time, now) || !compatible(state, p.gameId, p.userId)) return state;
+        if (p.ownAd && !adActive(state.ownAds[p.gameId], now) || p.adId && !adActive(state.ads.find(ad => ad.id === p.adId), now)) return state;
+        return { ...state, proposal: { ...p, status: 'accepted' } };
+      }
+      case 'DECLINE_SCHEDULE': {
+        const p = state.proposal;
+        return !p || p.status !== 'pending' || !['me', 'rival'].includes(event.actor) || p.lastProposer === event.actor ? state : { ...state, proposal: { ...p, status: 'declined' } };
+      }
+      default: return state;
+    }
+  }
+  return { catalog, platforms, users, gameById, userById, versionsFor, createHub, transition, compatible, searchUsers, adActive, schedulingError };
+});
+
+</script>
+<script>
+(() => {
+  'use strict';
+  const M = window.VenzaMatchmaker;
+  const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+  const money = cents => (cents / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  const format = time => new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(time);
+  const fieldTime = time => {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(time).map(p => [p.type, p.value]));
+    return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}`;
+  };
+  const parseTime = text => /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(text) ? Date.parse(text + ':00-03:00') : NaN;
+  function mount({ onNavigate, onStart }) {
+    let state = M.createHub(), route = 'home', tab = 'rivals', query = '', feedback = '', focusTarget = '';
+    const main = document.querySelector('#main');
+    main.querySelector('.foot').insertAdjacentHTML('beforebegin', '<section class="hub-page" id="mygames-page" hidden></section><section class="hub-page" id="game-page" hidden></section><section class="hub-page" id="opponents-page" hidden></section>');
+    const nodes = { mygames: document.querySelector('#mygames-page'), game: document.querySelector('#game-page'), opponents: document.querySelector('#opponents-page') };
+    const rail = document.querySelector('.rail-games');
+    rail.replaceChildren();
+    const currentGame = () => route.split('/')[1];
+    function dispatch(type, data = {}) {
+      const next = M.transition(state, { type, ...data });
+      if (next === state) { feedback = 'Não foi possível aplicar esta ação. Confira o horário, a disponibilidade e as preferências.'; return false; }
+      state = next; feedback = ''; return true;
+    }
+    const nav = destination => { feedback = ''; onNavigate(destination); };
+    const head = (title, description) => `<div class="page-head"><div><h1 class="hub-heading" tabindex="-1">${escape(title)}</h1><p>${escape(description)}</p></div><span class="quiet">MATCHMAKER · DEMONSTRAÇÃO</span></div><p class="hub-feedback" role="status">${escape(feedback)}</p>`;
+    const gameName = id => M.gameById(id)?.name || '';
+    function renderRail() {
+      const games = M.catalog.filter(game => state.configs[game.id]);
+      rail.innerHTML = games.length ? games.map(game => `<button class="rail-game" data-hub-game="${game.id}"><span class="game-icon ${game.id === 'efootball' ? 'ef' : ''}" aria-hidden="true">${game.id === 'fc' ? 'FC' : 'e'}</span>${escape(game.name)}</button>`).join('') : '<p class="hub-rail-empty">Configure um jogo na Central para encontrá-lo aqui.</p>';
+    }
+    function renderMyGames() {
+      const games = M.catalog.filter(game => state.configs[game.id]);
+      nodes.mygames.innerHTML = head('Seus jogos', 'Configure seus jogos, encontre um rival ou publique quando quer jogar.') + (games.length ? `<div class="owned-games">${games.map(game => {
+        const config = state.configs[game.id], ad = state.ownAds[game.id], active = M.adActive(ad, Date.now());
+        return `<article class="owned-game"><div class="owned-game-top"><span class="game-icon ${game.id === 'efootball' ? 'ef' : ''}" aria-hidden="true">${game.id === 'fc' ? 'FC' : 'e'}</span><div><h2>${escape(game.name)}</h2><p>${escape(config.version)} · ${escape(config.platform)}</p></div></div><span class="hub-badge ${active ? 'available' : ''}">${active ? 'Procurando confronto' : 'Procura desativada'}</span><p class="hub-description">${active ? escape(format(ad.start) + ' até ' + format(ad.end) + ' · Brasília') : 'Adicionar o jogo não publica sua disponibilidade.'}</p><div class="flow-actions"><button class="button primary" data-hub-action="opponents" data-id="${game.id}">Marcar confronto</button><button class="button" data-hub-action="availability" data-id="${game.id}">${active ? 'Gerenciar procura' : 'Publicar disponibilidade'}</button><button class="hub-link" data-hub-action="game" data-id="${game.id}">Minhas preferências</button></div></article>`;
+      }).join('')}</div>` : '<div class="hub-empty"><h2>Quais jogos você tem?</h2><p>Adicione um jogo da Central e informe sua plataforma. As demais preferências podem ficar para depois.</p><button class="button primary" data-hub-action="catalog">Explorar a Central de jogos</button></div>') + '<p class="platform-note">Contatos, anúncios e propostas são fictícios e ficam apenas nesta aba. Recarregar reinicia a demonstração.</p>';
+    }
+    function configForm(id) {
+      const config = state.configs[id], versions = M.versionsFor(id);
+      return `<form id="game-config-form" class="form-panel"><h2>${config ? 'Minhas preferências' : 'Configuração inicial'}</h2><p class="intro">${config ? 'Complete quando quiser. Alterar plataforma ou edição encerra o anúncio anterior.' : 'Só precisamos da plataforma e, no EA SPORTS FC, da edição. A procura começa apenas quando você publicar.'}</p><div class="fields"><label class="field">Plataforma *<select name="platform" required><option value="">Selecione sua plataforma</option>${M.platforms.map(platform => `<option ${config?.platform === platform ? 'selected' : ''}>${escape(platform)}</option>`).join('')}</select></label><label class="field">${id === 'fc' ? 'Edição *' : 'Atualização do jogo'}<select name="version" ${id !== 'fc' ? 'disabled' : 'required'}>${versions.map(version => `<option ${config?.version === version ? 'selected' : ''}>${escape(version)}</option>`).join('')}</select></label></div>${id === 'efootball' ? '<p class="platform-note">Mantenha o eFootball atualizado com a última versão.</p>' : ''}<details class="hub-options"><summary>Personalizar confrontos · opcional</summary><div class="fields"><label class="field">Seu ID dentro do jogo<input name="gameNickname" maxlength="40" value="${escape(config?.gameNickname)}" placeholder="Pode completar depois"></label><label class="field">Valor habitual por jogador (R$)<input name="value" type="number" min="1" max="10000" step="0.01" value="${config?.valueCents ? config.valueCents / 100 : ''}" placeholder="A combinar"></label><label class="field">Regra de empate preferida<select name="draw"><option value="none" ${!config || config.draw === 'none' ? 'selected' : ''}>Empate sem vencedor</option><option value="me" ${config?.draw === 'me' ? 'selected' : ''}>Empate conta como minha vitória</option><option value="rival" ${config?.draw === 'rival' ? 'selected' : ''}>Empate conta como vitória do adversário</option></select></label></div><p class="platform-note">X1 nesta entrega. Preferências preenchem a proposta e ainda precisam do aceite do adversário.</p></details><div class="flow-actions"><button class="button primary" type="submit">${config ? 'Salvar preferências' : 'Adicionar aos seus jogos'}</button></div></form>`;
+    }
+    function availabilityForm(id) {
+      const ad = state.ownAds[id], active = M.adActive(ad, Date.now()), now = Date.now();
+      const proposedStart = active ? Math.max(ad.start, Math.ceil((now + 60000) / 60000) * 60000) : now + 3600000;
+      const proposedEnd = active && ad.end > proposedStart ? ad.end : proposedStart + 3600000;
+      return `<section class="form-panel" id="availability-panel"><h2 tabindex="-1">Procurando confronto</h2><p class="intro">Publique sua disponibilidade. Isso não confirma uma partida automaticamente.</p>${ad ? `<div class="hub-ad-status"><span class="hub-badge ${active ? 'available' : ''}">${active ? 'Anúncio ativo' : 'Anúncio pausado ou encerrado'}</span><p>${escape(format(ad.start) + ' até ' + format(ad.end))} · Brasília</p><p>${ad.allowCounter ? 'Aceita contraproposta de horário.' : 'Não aceita contraproposta de horário.'}</p>${active ? `<button class="button" data-hub-action="pause" data-id="${id}">Pausar procura</button>` : ''}</div>` : ''}<form id="availability-form"><div class="fields"><label class="field">Quando quer jogar?<select name="mode" id="availability-mode"><option value="scheduled">Com horário marcado</option><option value="now">Jogar agora · por 1 hora</option></select></label></div><div class="fields" id="availability-time-fields"><label class="field">Disponível a partir de *<input name="start" type="datetime-local" value="${fieldTime(proposedStart)}" required></label><label class="field">Até *<input name="end" type="datetime-local" value="${fieldTime(proposedEnd)}" required></label></div><label class="check"><input type="checkbox" name="allowCounter" ${!ad || ad.allowCounter ? 'checked' : ''}>Aceito receber contraproposta de horário.</label><p class="platform-note">Horários de Brasília. Sem essa opção, quem encontrar seu anúncio deverá escolher dentro da faixa publicada. A duração máxima nesta prévia é de 24 horas.</p><div class="flow-actions"><button class="button primary" type="submit">${ad ? 'Atualizar disponibilidade' : 'Publicar disponibilidade'}</button></div></form>${active ? `<div class="simulation"><h3>Teste da permissão do seu anúncio</h3><p>${ad.allowCounter ? 'Simule um rival pedindo outro horário. Você ainda precisa aceitar ou recusar.' : 'Seu anúncio bloqueia contrapropostas. A permissão pertence a quem publicou.'}</p><button class="button" data-hub-action="incoming-counter" data-id="${id}" ${ad.allowCounter && M.users.some(user => M.compatible(state, id, user.id)) ? '' : 'disabled'}>Simular contraproposta recebida</button></div>` : ''}</section>`;
+    }
+    function renderGame(id) {
+      const game = M.gameById(id), config = state.configs[id];
+      nodes.game.innerHTML = `<div class="breadcrumb"><button data-hub-action="${config ? 'mygames' : 'catalog'}">${config ? 'Seus jogos' : 'Central de jogos'}</button><span>/</span><span>${escape(game.name)}</span></div>` + head(game.name, game.description) + (config ? `<div class="hub-game-actions"><span class="hub-badge">Configurado para confrontos</span><button class="button primary" data-hub-action="opponents" data-id="${id}">Marcar confronto</button></div>` : '') + `<div class="hub-config-grid">${configForm(id)}${config ? availabilityForm(id) : '<aside class="hub-help"><h2>Uma configuração simples</h2><p>Adicionar o jogo não ativa a procura e não envia convites. Em Seus jogos você decide quando publicar sua disponibilidade ou procurar alguém.</p></aside>'}</div>`;
+    }
+    function candidate(user, id, ad) {
+      const compatible = M.compatible(state, id, user.id), saved = state.rivalIds.includes(user.id), account = user.games.find(game => game.id === id);
+      return `<article class="hub-candidate"><div class="hub-candidate-person"><span class="avatar" aria-hidden="true">${escape(user.nickname.slice(0, 2).toUpperCase())}</span><div><h3>${escape(user.nickname)}</h3><p>${account ? escape(account.version + ' · ' + account.platform) : 'Não configurou este jogo na demonstração'}</p></div></div>${ad ? `<p class="hub-description">${escape(format(ad.start) + ' até ' + format(ad.end))} · Brasília</p><span class="hub-badge">${ad.allowCounter ? 'Aceita outro horário' : 'Somente o horário anunciado'}</span>` : ''}<p class="platform-note">${compatible ? 'Mesma edição e plataforma declaradas nesta prévia.' : 'Edição ou plataforma diferente da sua configuração.'}</p><div class="flow-actions"><button class="button primary" data-hub-action="select" data-user="${user.id}" ${ad ? `data-ad="${ad.id}"` : ''} ${compatible ? '' : 'disabled'}>Propor confronto</button><button class="button" data-hub-action="${saved ? 'remove-rival' : 'save-rival'}" data-user="${user.id}">${saved ? 'Remover dos rivais' : 'Salvar como rival'}</button></div></article>`;
+    }
+    function schedulePanel(id) {
+      const selected = state.selection?.gameId === id ? state.selection : null;
+      if (!selected) return '';
+      const user = M.userById(selected.userId), ad = state.ads.find(item => item.id === selected.adId), proposal = state.proposal?.gameId === id ? state.proposal : null;
+      const canCounter = !ad || ad.allowCounter;
+      if (proposal) {
+        const pending = proposal.status === 'pending', myTurn = proposal.lastProposer === 'rival';
+        return `<section class="form-panel hub-schedule" id="schedule-panel"><h2 tabindex="-1">${proposal.ownAd ? 'Contraproposta ao seu anúncio' : 'Horário com ' + escape(user.nickname)}</h2><div class="hub-proposed-time">${escape(format(proposal.time))}<small>Horário de Brasília · ${proposal.counter ? 'contraproposta' : 'proposta'}</small></div><p class="intro">${proposal.status === 'accepted' ? 'Horário aceito pelos dois participantes simulados. Continue para combinar as regras.' : proposal.status === 'declined' ? 'O horário foi recusado na demonstração. Você pode escolher outra pessoa ou preparar uma nova proposta.' : myTurn ? 'O adversário sugeriu este horário. A próxima decisão é sua.' : 'Você propôs este horário. Aguardando o adversário simulado.'}</p>${pending && myTurn ? `<div class="flow-actions"><button class="button primary" data-hub-action="accept-time">Aceitar horário e continuar</button><button class="button" data-hub-action="decline-time">Recusar horário</button></div>${canCounter ? `<form id="counter-form"><label class="field">Sugerir outro horário<input name="time" type="datetime-local" value="${fieldTime(proposal.time + 3600000)}" required></label><button class="button" type="submit">Enviar contraproposta</button></form>` : '<p class="platform-note">Este anúncio não recebe contrapropostas. Você pode aceitar ou recusar o novo horário sugerido por quem publicou.</p>'}` : ''}${pending && !myTurn ? '<div class="simulation"><h3>Resposta do adversário simulado</h3><div class="actions"><button class="button primary" data-hub-action="simulate-accept">Simular aceite do horário</button><button class="button" data-hub-action="simulate-counter">Simular outro horário</button><button class="button" data-hub-action="simulate-decline">Simular recusa</button></div></div>' : ''}${proposal.status === 'accepted' ? '<button class="button primary" data-hub-action="continue">Continuar para as regras</button>' : ''}${proposal.status === 'declined' ? '<button class="button" data-hub-action="clear-selection">Escolher outro adversário</button>' : ''}</section>`;
+      }
+      const suggested = ad ? Math.max(ad.start, Math.ceil((Date.now() + 60000) / 60000) * 60000) : Date.now() + 3600000;
+      return `<section class="form-panel hub-schedule" id="schedule-panel"><h2 tabindex="-1">Quando jogar com ${escape(user.nickname)}?</h2><p class="intro">${ad ? escape('Disponibilidade anunciada: ' + format(ad.start) + ' até ' + format(ad.end) + '. ' + (ad.allowCounter ? 'Você também pode propor outro horário.' : 'Este jogador não aceita outro horário.')) : 'Um rival não precisa estar procurando confronto para receber uma proposta.'}</p><form id="schedule-form"><label class="field">Horário proposto *<input id="schedule-time" name="time" type="datetime-local" value="${fieldTime(suggested)}" ${ad && !ad.allowCounter ? `min="${fieldTime(ad.start)}" max="${fieldTime(ad.end)}"` : ''} required></label><p id="schedule-error" class="flow-error" role="status"></p><p class="platform-note">Horário de Brasília. Esta proposta ainda depende do aceite do adversário.</p><div class="flow-actions"><button id="send-schedule" class="button primary" type="submit">Enviar proposta de horário</button><button class="button" type="button" data-hub-action="clear-selection">Escolher outra pessoa</button></div></form></section>`;
+    }
+    function renderOpponents(id) {
+      if (!state.configs[id]) { nodes.opponents.innerHTML = head('Configure seu jogo primeiro', 'Informe plataforma e edição antes de procurar alguém.') + `<button class="button primary" data-hub-action="game" data-id="${id}">Configurar ${escape(gameName(id))}</button>`; return; }
+      let list;
+      if (tab === 'rivals') list = state.rivalIds.map(M.userById).filter(Boolean).map(user => candidate(user, id)).join('');
+      else if (tab === 'search') list = M.searchUsers(query).map(user => candidate(user, id)).join('');
+      else list = state.ads.filter(ad => ad.gameId === id && M.adActive(ad, Date.now()) && M.compatible(state, id, ad.userId)).map(ad => candidate(M.userById(ad.userId), id, ad)).join('');
+      const config = state.configs[id];
+      nodes.opponents.innerHTML = `<div class="breadcrumb"><button data-hub-action="mygames">Seus jogos</button><span>/</span><span>${escape(gameName(id))}</span></div>` + head('Marcar confronto', 'Escolha um rival, procure um jogador ou encontre quem publicou disponibilidade.') + `<p class="hub-current-game">${escape(config.version)} · ${escape(config.platform)} · X1</p><nav class="hub-tabs" aria-label="Como encontrar adversário"><button data-hub-tab="rivals" aria-pressed="${tab === 'rivals'}">Meus rivais</button><button data-hub-tab="search" aria-pressed="${tab === 'search'}">Buscar jogador</button><button data-hub-tab="available" aria-pressed="${tab === 'available'}">Procurando confronto</button></nav>${tab === 'search' ? `<form class="hub-search" id="player-search-form"><label class="field">Nickname ou email completo<input name="query" value="${escape(query)}" placeholder="Ex.: bruno_demo ou bruno@example.com" autocomplete="off" minlength="2" required></label><button class="button" type="submit">Buscar jogador</button></form><p class="platform-note">Contas fictícias. Emails exigem correspondência exata e não aparecem nos cartões.</p>` : ''}<div class="hub-candidates">${list || `<p class="empty">${tab === 'rivals' ? 'Você ainda não salvou rivais. Procure um jogador para adicionar.' : tab === 'search' ? 'Faça uma busca por nickname ou email completo.' : 'Nenhum anúncio compatível está disponível nesta prévia.'}</p>`}</div><p class="platform-note">O filtro desta demonstração exige a mesma edição e a mesma plataforma declaradas. A compatibilidade real e o crossplay ainda dependem de integração e validação por jogo.</p>${schedulePanel(id)}`;
+      validateSchedule();
+    }
+    function validateSchedule() {
+      const input = document.querySelector('#schedule-time');
+      if (!input) return;
+      const error = M.schedulingError(state, parseTime(input.value), Date.now());
+      document.querySelector('#schedule-error').textContent = error;
+      document.querySelector('#send-schedule').disabled = Boolean(error);
+    }
+    function render() {
+      renderRail();
+      for (const [key, node] of Object.entries(nodes)) node.hidden = route !== key && !route.startsWith(key + '/');
+      if (route === 'mygames') renderMyGames();
+      else if (route.startsWith('game/')) renderGame(currentGame());
+      else if (route.startsWith('opponents/')) renderOpponents(currentGame());
+    }
+    function start() {
+      const p = state.proposal;
+      if (!p || p.status !== 'accepted') return;
+      const ok = onStart({ proposalId: p.id, gameId: p.gameId, game: gameName(p.gameId), config: { ...state.configs[p.gameId] },
+        opponent: { id: p.userId, nickname: M.userById(p.userId).nickname }, time: p.time, scheduleLabel: format(p.time) + ' · Brasília' });
+      if (ok === false) { feedback = 'Há outro confronto em andamento. Conclua-o ou retome-o antes de abrir esta proposta.'; render(); }
+    }
+    function act(button) {
+      const action = button.dataset.hubAction, id = button.dataset.id || currentGame();
+      if (action === 'catalog') nav('home');
+      if (action === 'mygames') nav('mygames');
+      if (action === 'game') nav('game/' + id);
+      if (action === 'availability') { focusTarget = 'availability-panel'; nav('game/' + id); }
+      if (action === 'opponents') { tab = 'rivals'; dispatch('CLEAR_SELECTION'); nav('opponents/' + id); }
+      if (action === 'save-rival' || action === 'remove-rival') { dispatch(action === 'save-rival' ? 'SAVE_RIVAL' : 'REMOVE_RIVAL', { userId: button.dataset.user }); render(); }
+      if (action === 'pause') { dispatch('PAUSE_AD', { gameId: id }); render(); }
+      if (action === 'select') { dispatch('SELECT_USER', { gameId: id, userId: button.dataset.user, adId: button.dataset.ad }); render(); focusPanel(); }
+      if (action === 'clear-selection') { dispatch('CLEAR_SELECTION'); render(); }
+      if (action === 'simulate-counter') { dispatch('COUNTER_SCHEDULE', { actor: 'rival', time: state.proposal.time + 3600000 }); render(); focusPanel(); }
+      if (action === 'simulate-decline' || action === 'decline-time') { dispatch('DECLINE_SCHEDULE', { actor: action === 'simulate-decline' ? 'rival' : 'me' }); render(); }
+      if (action === 'simulate-accept' || action === 'accept-time') {
+        if (dispatch('ACCEPT_SCHEDULE', { actor: action === 'simulate-accept' ? 'rival' : 'me' })) { render(); start(); } else render();
+      }
+      if (action === 'continue') start();
+      if (action === 'incoming-counter') {
+        const user = M.users.find(item => M.compatible(state, id, item.id));
+        if (user && dispatch('RECEIVE_COUNTER', { gameId: id, userId: user.id, time: state.ownAds[id].end + 1800000 })) { tab = 'rivals'; nav('opponents/' + id); focusPanel(); } else render();
+      }
+    }
+    function focusPanel() { const heading = document.querySelector('#schedule-panel h2'); if (heading) { heading.focus(); heading.scrollIntoView({ block: 'start' }); } }
+    Object.values(nodes).forEach(node => {
+      node.addEventListener('click', event => {
+        const button = event.target.closest('button'); if (!button) return;
+        if (button.dataset.hubTab) { tab = button.dataset.hubTab; dispatch('CLEAR_SELECTION'); render(); return; }
+        if (button.dataset.hubAction) act(button);
+      });
+      node.addEventListener('input', event => { if (event.target.id === 'schedule-time') validateSchedule(); });
+      node.addEventListener('change', event => {
+        if (event.target.id === 'availability-mode') {
+          const fields = document.querySelector('#availability-time-fields');
+          fields.hidden = event.target.value === 'now'; fields.querySelectorAll('input').forEach(input => { input.required = event.target.value !== 'now'; });
+        }
+      });
+      node.addEventListener('submit', event => {
+        event.preventDefault(); const form = event.target, data = new FormData(form), id = currentGame();
+        if (form.id === 'game-config-form') {
+          if (dispatch('SAVE_CONFIG', { gameId: id, config: { platform: data.get('platform'), version: id === 'efootball' ? 'Última versão' : data.get('version'), gameNickname: data.get('gameNickname'), draw: data.get('draw'), value: data.get('value') ?? '' } })) {
+            nav('mygames');
+          } else render();
+        }
+        if (form.id === 'availability-form') {
+          const now = Date.now(), immediate = data.get('mode') === 'now';
+          const startTime = immediate ? now + 1000 : parseTime(data.get('start'));
+          if (dispatch('PUBLISH_AD', { gameId: id, start: startTime, end: immediate ? now + 3600000 : parseTime(data.get('end')), allowCounter: data.has('allowCounter') })) feedback = 'Disponibilidade publicada nesta demonstração. Você pode pausá-la quando quiser.';
+          render();
+        }
+        if (form.id === 'player-search-form') { query = String(data.get('query') || '').trim(); dispatch('CLEAR_SELECTION'); render(); }
+        if (form.id === 'schedule-form') { dispatch('SEND_SCHEDULE', { time: parseTime(data.get('time')) }); render(); focusPanel(); }
+        if (form.id === 'counter-form') { dispatch('COUNTER_SCHEDULE', { actor: 'me', time: parseTime(data.get('time')) }); render(); focusPanel(); }
+      });
+    });
+    rail.addEventListener('click', event => { const button = event.target.closest('[data-hub-game]'); if (button) nav('game/' + button.dataset.hubGame); });
+    return {
+      validRoute: value => value === 'mygames' || /^(game|opponents)\/(fc|efootball)$/.test(value),
+      show(value) { route = value; render(); },
+      title(value) { return value === 'mygames' ? 'Seus jogos' : value.startsWith('opponents/') ? 'Encontrar adversário' : gameName(value.split('/')[1]); },
+      focus() {
+        const target = focusTarget ? document.querySelector('#' + focusTarget + ' h2') : Object.values(nodes).find(node => !node.hidden)?.querySelector('.hub-heading');
+        focusTarget = ''; if (target) { target.focus(); target.scrollIntoView({ block: 'start' }); }
+      },
+      openGame(name) { const game = M.catalog.find(item => item.name === name); if (game) nav('game/' + game.id); },
+      openOpponents(id) { if (state.configs[id]) { tab = 'rivals'; dispatch('CLEAR_SELECTION'); nav('opponents/' + id); } else nav('game/' + id); },
+      isRival(userId) { return state.rivalIds.includes(userId); },
+      saveRival(userId) { dispatch('SAVE_RIVAL', { userId }); renderRail(); }
+    };
+  }
+  window.VenzaMatchmakerUI = { mount };
+})();
+
+</script>
+<script>
+(() => {
+  'use strict';
+  const { createDuel, transition, validScore, versionsFor } = window.VenzaDuel;
+  const q = selector => document.querySelector(selector);
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const money = cents => (cents / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  let duel = createDuel(), page = 'home', counter = 1, proof = null, proofUrl = '', confrontation = null;
+  const titles = {
+    rules: 'Marcar confronto', values: 'Marcar confronto', confirmation: 'Confirme seu confronto',
+    room: 'Sala da partida', result: 'Informar resultado', review: 'Aguardando adversário',
+    dispute: 'Resultado em análise', completed: 'Confronto concluído', expired: 'Proposta expirada'
+  };
+  const drawLabel = () => duel.draw === 'me' ? 'Empate conta como sua vitória.' :
+    duel.draw === 'rival' ? 'Empate conta como vitória do adversário.' : 'Empate sem vencedor.';
+  const scoreLabel = score => `${score.me} × ${score.rival}`;
+  q('#values-form').insertAdjacentHTML('afterend', `
+    <section class="form-panel" id="confirmation-form" hidden aria-labelledby="confirm-title">
+      <h2 id="confirm-title" tabindex="-1">Tudo certo para entrar em campo?</h2>
+      <p class="intro">Os dois aceitaram a regra de empate e o valor. Revise o acordo antes de abrir a sala.</p>
+      <dl class="agreement-list"><div><dt>Jogo / versão</dt><dd id="confirm-game"></dd></div><div><dt>Regra de empate</dt><dd id="confirm-draw"></dd></div><div><dt>Por jogador</dt><dd id="confirm-value"></dd></div><div><dt>Pote demonstrativo</dt><dd id="confirm-pot"></dd></div><div><dt>Tarifa nesta prévia</dt><dd>R$ 0,00 · isenção simulada</dd></div></dl>
+      <p class="flow-note">Nenhum valor será cobrado ou reservado. Este acordo vale apenas para a demonstração.</p>
+      <label class="check"><input type="checkbox" id="confirm-consent">Revisei o jogo, a regra de empate e os valores simulados.</label>
+      <div class="flow-actions"><button class="button" id="edit-agreement">Ajustar acordo</button><button class="button primary" id="confirm-duel" disabled>Confirmar confronto e abrir sala</button></div>
+    </section>
+    <section class="form-panel" id="room-form" hidden aria-labelledby="room-title">
+      <div class="flow-banner"><span id="room-code"></span><span class="status-label" id="room-status">Aguardando jogadores</span></div>
+      <h2 id="room-title" tabindex="-1">Encontre seu adversário no jogo</h2><p class="intro">A partida acontece fora da Venza. Aqui vocês acompanham o acordo e informam o resultado.</p>
+      <div class="flow-duel"><div class="flow-player"><div class="avatar" aria-hidden="true">MT</div>Você<small id="own-ready-status">Ainda não está pronto</small></div><b>VS</b><div class="flow-player"><div class="avatar" aria-hidden="true">J2</div><span id="room-opponent-name">Adversário</span><small id="rival-ready-status">Ainda não está pronto</small></div></div>
+      <ol class="room-instructions"><li id="room-game-instruction"></li><li>Confira o acordo e combine a conexão com o adversário. Oponente desta prévia: <strong id="room-opponent-id">jogador2_demo</strong>, uma identificação fictícia.</li><li>Ao terminar, guarde uma imagem do placar para informar o resultado.</li></ol>
+      <div class="flow-actions"><button class="button" id="ready-me">Estou pronto</button><button class="button primary" id="finish-play" disabled>Simular partida encerrada</button></div>
+      <div class="simulation"><h3>Controle da demonstração</h3><p>O outro participante é fictício. Use este controle para seguir pela jornada.</p><div class="actions"><button class="button" id="ready-rival">Simular adversário pronto</button></div></div>
+    </section>
+    <section class="form-panel" id="result-form" hidden aria-labelledby="result-title">
+      <h2 id="result-title" tabindex="-1">Como terminou a partida?</h2><p class="intro">Informe o placar pelo seu ponto de vista. O adversário também precisa informar o resultado.</p>
+      <div class="flow-score"><label class="field">Seus gols<input id="own-goals" type="number" min="0" max="99" step="1" inputmode="numeric" value="2"></label><b aria-hidden="true">×</b><label class="field">Gols do adversário<input id="rival-goals" type="number" min="0" max="99" step="1" inputmode="numeric" value="1"></label></div>
+      <label class="field file-field">Comprovante do resultado<input id="proof-file" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="proof-help"></label><p class="platform-note" id="proof-help">PNG, JPG ou WebP, até 8 MB. A imagem fica apenas nesta aba e não é enviada a um servidor.</p>
+      <div class="proof-tools"><button class="button" id="use-example">Usar comprovante de demonstração</button><button class="button" id="clear-proof" hidden>Remover comprovante</button></div>
+      <figure class="proof-preview" id="proof-preview" hidden><img id="proof-image" alt="Comprovante selecionado nesta aba" hidden><div class="sample-proof" id="proof-example" hidden><small>DEMONSTRAÇÃO · SEM PARTIDA REAL</small><strong id="proof-example-score">2 × 1</strong><p>Você / Jogador 2</p></div><figcaption id="proof-name"></figcaption></figure>
+      <p class="flow-error" id="report-error" role="status">Anexe uma imagem ou use o comprovante de demonstração para continuar.</p><div class="flow-actions"><button class="button primary" id="submit-result" disabled>Enviar resultado demonstrativo</button></div>
+    </section>
+    <section class="form-panel" id="review-form" hidden aria-labelledby="review-title">
+      <h2 id="review-title" tabindex="-1">Seu resultado foi registrado</h2><p class="intro">A conclusão depende do placar informado pelo adversário. Nenhum resultado é validado apenas pelo seu envio.</p>
+      <div class="flow-grid"><div class="report-card"><small>SEU PLACAR · VOCÊ × ADVERSÁRIO</small><strong id="review-score"></strong><p id="review-proof"></p></div><div class="report-card"><small>PLACAR DO ADVERSÁRIO</small><strong>—</strong><p>Aguardando o participante simulado.</p></div></div>
+      <div class="simulation"><h3>Teste os dois caminhos</h3><p>Faça o adversário concordar com o placar ou informar um resultado diferente.</p><div class="actions"><button class="button primary" id="rival-agrees">Simular placar igual</button><button class="button" id="rival-disagrees">Simular divergência</button></div></div>
+    </section>
+    <section class="form-panel" id="dispute-form" hidden aria-labelledby="dispute-title">
+      <div class="flow-banner"><span>Placares divergentes</span><span class="status-label">Conclusão suspensa</span></div><h2 id="dispute-title" tabindex="-1">Precisamos revisar o resultado</h2><p class="intro">Os placares abaixo usam a mesma ordem: você × adversário. A disputa permanece aberta até uma decisão.</p>
+      <div class="flow-grid"><div class="report-card"><small>VOCÊ INFORMOU</small><strong id="dispute-own-score"></strong><p id="dispute-own-proof"></p></div><div class="report-card"><small>O ADVERSÁRIO INFORMOU</small><strong id="dispute-rival-score"></strong><p>Comprovante do adversário simulado</p></div></div>
+      <div class="dispute-form"><label class="field">Seu relato (de 10 a 500 caracteres)<textarea id="dispute-note" minlength="10" maxlength="500" placeholder="Explique o que aconteceu e o que aparece no comprovante."></textarea></label><button class="button" id="send-note" disabled>Enviar relato demonstrativo</button><p class="feedback" id="note-status" role="status"></p></div>
+      <div class="simulation admin-simulation"><h3>Simulação da análise administrativa</h3><p>Este painel serve para revisar a experiência. A decisão abaixo não é uma análise real dos comprovantes.</p><label class="field">Decisão<select id="admin-choice"><option value="">Selecione a decisão simulada</option><option value="own">Confirmar o seu placar</option><option value="rival">Confirmar o placar do adversário</option><option value="cancel">Anular o confronto</option></select></label><label class="field">Justificativa (de 10 a 500 caracteres)<textarea id="admin-reason" minlength="10" maxlength="500" placeholder="Registre a justificativa da decisão demonstrativa."></textarea></label><button class="button primary" id="resolve-dispute" disabled>Simular decisão da administração</button></div>
+    </section>
+    <section class="form-panel" id="completed-form" hidden aria-labelledby="completed-title">
+      <div class="outcome-header"><div class="eyebrow">Resultado de demonstração</div><h2 id="completed-title" tabindex="-1">Confronto concluído</h2><strong id="completed-score"></strong><p id="completed-method"></p></div>
+      <div class="settlement-row"><span>Valor por jogador</span><b id="completed-stake"></b></div><div class="settlement-row"><span>Pote demonstrativo</span><b id="completed-pot"></b></div><div class="settlement-row"><span>Tarifa nesta prévia</span><b>R$ 0,00</b></div><div class="settlement-row"><span id="completed-me-label">Destino simulado · você</span><b id="completed-me"></b></div><div class="settlement-row"><span id="completed-rival-label">Destino simulado · adversário</span><b id="completed-rival"></b></div>
+      <p class="resolution-reason" id="completed-reason" hidden></p><p class="flow-note">Valores ilustrativos, sem saldo disponível para saque. A conclusão é registrada uma única vez nesta demonstração.</p><div class="flow-actions"><button class="button" data-page="home">Voltar à central de jogos</button><button class="button primary" id="new-duel">Preparar outro confronto</button></div>
+    </section>
+    <section class="form-panel" id="expired-form" hidden aria-labelledby="expired-title"><div class="eyebrow">Proposta encerrada</div><h2 id="expired-title" tabindex="-1">O prazo de aceite expirou</h2><p class="intro">O adversário simulado não aceitou a tempo. Nenhuma partida foi confirmada e nenhum valor foi reservado.</p><div class="flow-actions"><button class="button" data-page="home">Voltar à central de jogos</button><button class="button primary" id="retry-duel">Preparar nova proposta</button></div></section>
+    <details class="history" id="submitted-proof" hidden><summary>Ver seu comprovante registrado nesta aba</summary><figure class="proof-preview"><img id="submitted-proof-image" alt="Comprovante local informado para este confronto" hidden><div class="sample-proof" id="submitted-proof-example" hidden><small>DEMONSTRAÇÃO · SEM PARTIDA REAL</small><strong id="submitted-proof-score"></strong><p>Você / Jogador 2</p></div><figcaption id="submitted-proof-name"></figcaption></figure></details>
+    <details class="history" id="duel-history" hidden><summary>Histórico desta demonstração</summary><ol id="history-list"></ol></details><p id="flow-live" class="helper" role="status" aria-live="polite"></p>
+  `);
+  q('#simulate-rule').insertAdjacentHTML('beforeend', '<button class="button" id="expire-rule">Simular expiração</button>');
+  q('#value-feedback').insertAdjacentHTML('afterend', '<div class="preview-actions value-feedback-row" id="value-simulation" hidden><span>O adversário simulado recebeu sua proposta.</span><button class="button" id="accept-value">Simular aceite do valor</button><button class="button" id="expire-value">Simular expiração</button></div>');
+  q('#activity-status').insertAdjacentHTML('afterend', '<button class="button resume-button" id="resume-duel" hidden>Retomar confronto</button>');
+  q('#confirm-consent').checked = false;
+  const configurationPanel = q('#duel-game').closest('section');
+  configurationPanel.querySelector('.fields').insertAdjacentHTML('afterend', '<p class="platform-note" id="version-hint" hidden>O eFootball precisa estar atualizado com a última versão.</p>');
+  const phasePanels = {
+    rules: '#rules-form', values: '#values-form', confirmation: '#confirmation-form', room: '#room-form',
+    result: '#result-form', review: '#review-form', dispute: '#dispute-form', completed: '#completed-form', expired: '#expired-form'
+  };
+  q('#confirm-game').closest('dl').insertAdjacentHTML('afterbegin', '<div><dt>Adversário</dt><dd id="confirm-opponent"></dd></div><div><dt>Horário aceito</dt><dd id="confirm-schedule"></dd></div>');
+  q('.steps').insertAdjacentHTML('beforebegin', '<div class="flow-banner" id="confrontation-context" hidden><span id="confrontation-context-label"></span><button class="button" id="change-opponent">Trocar adversário</button></div>');
+  q('#completed-form .flow-actions').insertAdjacentHTML('beforeend', '<button class="button" id="save-opponent" hidden>Salvar adversário como rival</button>');
+  const hub = window.VenzaMatchmakerUI.mount({ onNavigate: destination => navigate(destination), onStart: beginConfrontation });
+  function dispatch(event) {
+    const previous = duel;
+    duel = transition(duel, event);
+    if (duel === previous) return;
+    if (duel.phase !== previous.phase) q('#confirm-consent').checked = false;
+    render();
+    if (duel.phase !== previous.phase) {
+      const heading = q(phasePanels[duel.phase]).querySelector('h2');
+      if (heading.hasAttribute('tabindex')) heading.focus();
+      q('#flow-live').textContent = duel.events[duel.events.length - 1];
+    }
+  }
+  function render() {
+    const phase = duel.phase;
+    q('#home-page').hidden = page !== 'home'; q('#duel-page').hidden = page !== 'duel';
+    hub.show(page);
+    all('[data-page]').forEach(button => {
+      if (!button.closest('nav')) return;
+      const current = page === 'home' ? 'home' : page === 'duel' ? 'duel' : 'mygames';
+      if (button.dataset.page === current) button.setAttribute('aria-current', 'page');
+      else button.removeAttribute('aria-current');
+    });
+    q('#duel-title').textContent = titles[phase];
+    q('.duel-heading p').textContent = ['rules', 'values', 'confirmation'].includes(phase) ?
+      'Primeiro as regras. Depois, um valor que faça sentido para os dois.' : 'Acompanhe o acordo, a partida e a apuração do resultado.';
+    configurationPanel.hidden = Boolean(confrontation) || !['rules', 'values'].includes(phase);
+    q('#confrontation-context').hidden = !confrontation;
+    q('#change-opponent').hidden = !['rules', 'values', 'confirmation'].includes(phase);
+    if (confrontation) {
+      q('#confrontation-context-label').textContent = confrontation.opponent.nickname + ' · ' + confrontation.scheduleLabel;
+      q('#summary-opponent').textContent = confrontation.opponent.nickname;
+      q('#summary-platform').textContent = confrontation.config.platform;
+      q('#room-opponent-name').textContent = confrontation.opponent.nickname;
+      q('#room-opponent-id').textContent = confrontation.opponent.nickname;
+      q('#confirm-opponent').textContent = confrontation.opponent.nickname;
+      q('#confirm-schedule').textContent = confrontation.scheduleLabel;
+    }
+    q('.steps').hidden = !['rules', 'values', 'confirmation'].includes(phase);
+    Object.entries(phasePanels).forEach(([key, selector]) => { q(selector).hidden = key !== phase; });
+    q('#duel-game').value = duel.game;
+    const versions = versionsFor(duel.game), versionSelect = q('#duel-version');
+    if (Array.from(versionSelect.options).map(option => option.value).join('|') !== versions.join('|')) {
+      versionSelect.replaceChildren(...versions.map(version => new Option(version, version)));
+    }
+    versionSelect.value = duel.version;
+    versionSelect.disabled = versions.length === 1;
+    q('#version-hint').hidden = duel.game !== 'eFootball';
+    all('[name=draw]').forEach(input => { input.checked = input.value === duel.draw; });
+    q('#rule-consent').checked = duel.consent;
+    q('#summary-game').textContent = duel.game;
+    q('#summary-version').textContent = duel.version;
+    q('#summary-rule').textContent = drawLabel();
+    q('#send-rule').disabled = !duel.consent || duel.ruleSent;
+    q('#simulate-rule').hidden = !duel.ruleSent;
+    q('#rival-status').textContent = duel.ruleSent ? 'Regra enviada. Aguardando o adversário simulado.' : 'Adversário aguardando sua proposta.';
+    all('.steps .step').forEach((element, i) => {
+      const active = phase === 'rules' ? 1 : phase === 'values' ? 2 : 3;
+      element.className = 'step' + (i < active ? ' done' : i === active ? ' current' : '');
+      if (i === active) element.setAttribute('aria-current', 'step'); else element.removeAttribute('aria-current');
+    });
+    q('#accepted-rule').textContent = drawLabel() + ' Aceite simulado dos dois participantes.';
+    const hasAgreement = !['rules', 'values', 'expired'].includes(phase);
+    q('#summary-value').textContent = phase !== 'rules' && phase !== 'expired' && duel.valueCents !== null ? money(duel.valueCents) : 'A combinar';
+    q('#summary-pot').textContent = hasAgreement ? money(duel.valueCents * 2) : phase === 'values' ? 'Aguardando acordo' : 'A combinar';
+    all('[data-value]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.value) * 100 === duel.valueCents)));
+    q('#propose-value').disabled = duel.valueCents === null || duel.valueSent;
+    q('#proposal').setAttribute('aria-invalid', String(duel.valueCents === null));
+    q('#agreement').classList.toggle('error', duel.valueCents === null);
+    q('#agreement').textContent = duel.valueCents === null ? 'Informe de R$ 1 a R$ 10.000, com até duas casas decimais.' :
+      duel.valueSent ? 'Proposta de ' + money(duel.valueCents) + ' enviada ao adversário simulado.' : 'Sua proposta: ' + money(duel.valueCents) + ' por jogador. Aguardando acordo.';
+    q('#value-feedback').hidden = true; q('#value-simulation').hidden = !duel.valueSent || phase !== 'values';
+    const active = Boolean(confrontation);
+    q('#activity-title').textContent = active ? titles[phase] : 'Tudo pronto para começar';
+    q('#activity-description').textContent = active ? duel.game + ' · ' + confrontation.opponent.nickname + ' · ' + confrontation.scheduleLabel : 'Configure seus jogos e escolha entre marcar um confronto ou publicar disponibilidade.';
+    q('#resume-duel').hidden = !active;
+    q('#resume-duel').textContent = phase === 'completed' ? 'Ver resultado' : phase === 'expired' ? 'Ver proposta encerrada' : 'Retomar confronto';
+    if (phase === 'confirmation') {
+      q('#confirm-game').textContent = duel.game === 'eFootball' ? 'eFootball / Última versão' : duel.version;
+      q('#confirm-draw').textContent = drawLabel(); q('#confirm-value').textContent = money(duel.valueCents);
+      q('#confirm-pot').textContent = money(duel.valueCents * 2);
+      q('#confirm-duel').disabled = !q('#confirm-consent').checked;
+    }
+    q('#room-code').textContent = duel.id + ' · Sala de demonstração';
+    const platform = confrontation?.config.platform || 'plataforma configurada';
+    q('#room-game-instruction').textContent = duel.game === 'eFootball' ? 'Abra o eFootball atualizado com a última versão na plataforma ' + platform + '.' : 'Abra o ' + duel.version + ' na plataforma ' + platform + '. Seu adversário deve usar a mesma edição.';
+    q('#own-ready-status').textContent = duel.ownReady ? 'Pronto para jogar' : 'Ainda não está pronto';
+    q('#rival-ready-status').textContent = duel.rivalReady ? 'Pronto · simulado' : 'Ainda não está pronto';
+    q('#own-ready-status').classList.toggle('ready-state', duel.ownReady);
+    q('#rival-ready-status').classList.toggle('ready-state', duel.rivalReady);
+    q('#room-status').textContent = duel.ownReady && duel.rivalReady ? 'Ambos prontos' : 'Aguardando jogadores';
+    q('#ready-me').disabled = duel.ownReady; q('#ready-rival').disabled = duel.rivalReady;
+    q('#finish-play').disabled = !duel.ownReady || !duel.rivalReady;
+    if (duel.ownReport) {
+      q('#review-score').textContent = scoreLabel(duel.ownReport.score);
+      q('#review-proof').textContent = duel.ownReport.evidence.name;
+      q('#dispute-own-score').textContent = scoreLabel(duel.ownReport.score);
+      q('#dispute-own-proof').textContent = duel.ownReport.evidence.name;
+      q('#submitted-proof-score').textContent = scoreLabel(duel.ownReport.score);
+      q('#submitted-proof-name').textContent = duel.ownReport.evidence.name + ' · somente nesta aba';
+      q('#submitted-proof-example').hidden = duel.ownReport.evidence.kind !== 'example';
+      q('#submitted-proof-image').hidden = duel.ownReport.evidence.kind !== 'local';
+      if (proofUrl) q('#submitted-proof-image').src = proofUrl;
+    }
+    q('#submitted-proof').hidden = !duel.ownReport;
+    if (duel.rivalReport) q('#dispute-rival-score').textContent = scoreLabel(duel.rivalReport.score);
+    q('#send-note').disabled = Boolean(duel.note) || q('#dispute-note').value.trim().length < 10;
+    q('#dispute-note').disabled = Boolean(duel.note);
+    q('#note-status').textContent = duel.note ? 'Relato demonstrativo registrado: ' + duel.note : '';
+    if (phase === 'completed') renderCompleted();
+    q('#duel-history').hidden = duel.events.length < 2;
+    q('#history-list').replaceChildren(...duel.events.map(message => { const li = document.createElement('li'); li.textContent = message; return li; }));
+    q('#save-opponent').hidden = !confrontation || phase !== 'completed';
+    q('#save-opponent').disabled = Boolean(confrontation && hub.isRival(confrontation.opponent.id));
+    q('#save-opponent').textContent = confrontation && hub.isRival(confrontation.opponent.id) ? 'Adversário salvo nos rivais' : 'Salvar adversário como rival';
+    document.title = 'Venza | ' + (page === 'home' ? 'Central de jogos' : page === 'duel' ? titles[phase] : hub.title(page));
+    updateResultControls(); updateAdminControls();
+  }
+  function renderCompleted() {
+    const result = duel.settlement;
+    const labels = { me: 'Você venceu', rival: 'Vitória do adversário', none: 'Empate sem vencedor', cancelled: 'Confronto anulado' };
+    q('#completed-title').textContent = labels[result.winner];
+    q('#completed-score').textContent = duel.decision.score ? scoreLabel(duel.decision.score) : '—';
+    q('#completed-method').textContent = duel.decision.source === 'consensus' ? 'Placares confirmados pelos dois participantes simulados.' : 'Conclusão por decisão administrativa simulada.';
+    q('#completed-stake').textContent = money(duel.valueCents); q('#completed-pot').textContent = money(result.potCents);
+    const refund = result.winner === 'none' || result.winner === 'cancelled';
+    q('#completed-me-label').textContent = refund ? 'Devolução simulada · você' : 'Destino simulado · você';
+    q('#completed-rival-label').textContent = refund ? 'Devolução simulada · adversário' : 'Destino simulado · adversário';
+    q('#completed-me').textContent = money(result.meCents); q('#completed-rival').textContent = money(result.rivalCents);
+    q('#completed-reason').hidden = !duel.decision.reason;
+    q('#completed-reason').textContent = duel.decision.reason ? 'Justificativa simulada: ' + duel.decision.reason : '';
+  }
+  function navigate(destination, focus = true) {
+    page = ['home', 'duel'].includes(destination) || hub.validRoute(destination) ? destination : 'home';
+    if (page === 'duel' && !confrontation) page = 'mygames';
+    if (location.hash !== '#' + page) { const nextUrl = new URL(location.href); nextUrl.hash = page; history.pushState(null, '', nextUrl.href); }
+    render();
+    if (focus) {
+      if (page === 'home' || page === 'duel') { q(page === 'home' ? '#home-title' : '#duel-title').focus(); window.scrollTo(0, 0); }
+      else hub.focus();
+    }
+  }
+  function filterGames() {
+    const term = q('#game-search').value.trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    let count = 0;
+    all('.games .game').forEach(button => { button.hidden = !button.dataset.game.toLowerCase().includes(term); if (!button.hidden) count++; });
+    q('#empty-games').hidden = count !== 0;
+    q('#game-count').textContent = count + ' ' + (count === 1 ? 'jogo disponível' : 'jogos disponíveis') + ' na prévia';
+    q('#search-status').hidden = !term;
+    q('#search-status').textContent = count + ' ' + (count === 1 ? 'jogo encontrado.' : 'jogos encontrados.');
+  }
+  function clearProof() {
+    if (proofUrl) URL.revokeObjectURL(proofUrl);
+    proofUrl = ''; proof = null; q('#proof-file').value = '';
+    q('#proof-image').removeAttribute('src'); q('#proof-image').hidden = true;
+    q('#submitted-proof-image').removeAttribute('src'); q('#submitted-proof').open = false;
+    q('#proof-example').hidden = true; q('#proof-preview').hidden = true; q('#clear-proof').hidden = true;
+    updateResultControls();
+  }
+  function readScore() {
+    const a = q('#own-goals').value, b = q('#rival-goals').value;
+    return /^\d{1,2}$/.test(a) && /^\d{1,2}$/.test(b) ? { me: Number(a), rival: Number(b) } : null;
+  }
+  function updateResultControls(message) {
+    const score = readScore(), valid = validScore(score);
+    q('#submit-result').disabled = !valid || !proof || duel.phase !== 'result';
+    q('#report-error').hidden = Boolean(valid && proof && !message);
+    q('#report-error').textContent = message || (!valid ? 'Informe dois placares inteiros de 0 a 99.' : 'Anexe uma imagem ou use o comprovante de demonstração para continuar.');
+    q('#proof-example-score').textContent = valid ? scoreLabel(score) : '— × —';
+    q('#own-goals').setAttribute('aria-invalid', String(!valid)); q('#rival-goals').setAttribute('aria-invalid', String(!valid));
+  }
+  function updateAdminControls() {
+    const reason = q('#admin-reason').value.trim();
+    q('#resolve-dispute').disabled = duel.phase !== 'dispute' || !q('#admin-choice').value || reason.length < 10 || reason.length > 500;
+  }
+  function resetDuelInputs() {
+    clearProof();
+    q('#proposal').value = '30'; q('#own-goals').value = '2'; q('#rival-goals').value = '1';
+    q('#confirm-consent').checked = false; q('#dispute-note').value = ''; q('#admin-choice').value = ''; q('#admin-reason').value = '';
+    q('#flow-live').textContent = ''; q('#duel-history').open = false;
+  }
+  function beginConfrontation(info) {
+    if (confrontation?.proposalId === info.proposalId) { navigate('duel'); return true; }
+    if (confrontation && !['rules', 'values', 'confirmation', 'completed', 'expired'].includes(duel.phase)) return false;
+    resetDuelInputs(); confrontation = info;
+    duel = { ...createDuel({ id: 'DEMO-' + String(++counter).padStart(3, '0'), game: info.game, version: info.config.version, draw: info.config.draw }), valueCents: info.config.valueCents ?? 3000 };
+    q('#proposal').value = String(duel.valueCents / 100); navigate('duel'); return true;
+  }
+  function restart() {
+    const gameId = confrontation?.gameId;
+    resetDuelInputs(); confrontation = null; duel = createDuel();
+    if (gameId) hub.openOpponents(gameId); else navigate('mygames');
+  }
+  all('[data-page]').forEach(button => button.addEventListener('click', () => {
+    q('#game-search').value = ''; filterGames(); navigate(button.dataset.page);
+  }));
+  all('[data-game]').forEach(button => button.addEventListener('click', () => {
+    hub.openGame(button.dataset.game);
+  }));
+  q('#change-opponent').addEventListener('click', () => { if (confrontation && ['rules', 'values', 'confirmation'].includes(duel.phase)) hub.openOpponents(confrontation.gameId); });
+  q('#save-opponent').addEventListener('click', () => { if (confrontation && duel.phase === 'completed') { hub.saveRival(confrontation.opponent.id); render(); } });
+  q('#duel-game').addEventListener('change', event => dispatch({ type: 'CONFIGURE', game: event.target.value }));
+  q('#duel-version').addEventListener('change', event => dispatch({ type: 'CONFIGURE', version: event.target.value }));
+  all('[name=draw]').forEach(input => input.addEventListener('change', () => dispatch({ type: 'CONFIGURE', draw: input.value })));
+  q('#rule-consent').addEventListener('change', event => dispatch({ type: 'CONSENT_RULE', value: event.target.checked }));
+  const actions = {
+    'send-rule': () => dispatch({ type: 'SEND_RULE' }), 'accept-rule': () => dispatch({ type: 'ACCEPT_RULE' }),
+    'expire-rule': () => dispatch({ type: 'EXPIRE' }), 'expire-value': () => dispatch({ type: 'EXPIRE' }),
+    'back-rules': () => dispatch({ type: 'REVIEW_RULE' }), 'edit-agreement': () => dispatch({ type: 'REVIEW_RULE' }),
+    'propose-value': () => dispatch({ type: 'SEND_VALUE' }), 'accept-value': () => dispatch({ type: 'ACCEPT_VALUE' }),
+    'confirm-duel': () => dispatch({ type: 'CONFIRM', agreed: q('#confirm-consent').checked }),
+    'ready-me': () => dispatch({ type: 'READY', player: 'me' }), 'ready-rival': () => dispatch({ type: 'READY', player: 'rival' }),
+    'finish-play': () => dispatch({ type: 'FINISH_PLAY' }),
+    'submit-result': () => dispatch({ type: 'REPORT_RESULT', score: readScore(), evidence: proof }),
+    'rival-agrees': () => dispatch({ type: 'RIVAL_RESULT', score: { ...duel.ownReport.score } }),
+    'rival-disagrees': () => {
+      const score = duel.ownReport.score;
+      dispatch({ type: 'RIVAL_RESULT', score: score.me === score.rival ? { me: (score.me + 1) % 100, rival: score.rival } : { me: score.rival, rival: score.me } });
+    },
+    'send-note': () => dispatch({ type: 'SUBMIT_NOTE', note: q('#dispute-note').value }),
+    'resolve-dispute': () => dispatch({ type: 'RESOLVE_DISPUTE', choice: q('#admin-choice').value, reason: q('#admin-reason').value }),
+    'new-duel': restart, 'retry-duel': restart, 'resume-duel': () => navigate('duel'), 'clear-proof': clearProof
+  };
+  Object.entries(actions).forEach(([id, handler]) => q('#' + id).addEventListener('click', handler));
+  q('#confirm-consent').addEventListener('change', () => { q('#confirm-duel').disabled = !q('#confirm-consent').checked; });
+  q('#proposal').addEventListener('input', event => dispatch({ type: 'SET_VALUE', value: event.target.value }));
+  all('[data-value]').forEach(button => button.addEventListener('click', () => {
+    q('#proposal').value = button.dataset.value; dispatch({ type: 'SET_VALUE', value: button.dataset.value });
+  }));
+  q('#use-example').addEventListener('click', () => {
+    clearProof(); proof = { kind: 'example', name: 'Comprovante de demonstração · sem partida real' };
+    q('#proof-example').hidden = false; q('#proof-preview').hidden = false; q('#clear-proof').hidden = false;
+    q('#proof-name').textContent = proof.name; updateResultControls();
+  });
+  q('#proof-file').addEventListener('change', event => {
+    const file = event.target.files[0];
+    if (!file) return;
+    clearProof();
+    if (!['image/png', 'image/jpeg', 'image/webp'].includes(file.type) || file.size === 0 || file.size > 8 * 1024 * 1024) {
+      updateResultControls('Selecione uma imagem PNG, JPG ou WebP válida, com até 8 MB.'); return;
+    }
+    proofUrl = URL.createObjectURL(file); proof = { kind: 'local', name: file.name };
+    q('#proof-image').src = proofUrl; q('#proof-image').hidden = false;
+    q('#proof-preview').hidden = false; q('#clear-proof').hidden = false;
+    q('#proof-name').textContent = file.name + ' · somente nesta aba'; updateResultControls();
+  });
+  q('#proof-image').addEventListener('error', () => { clearProof(); updateResultControls('Não foi possível ler esta imagem. Escolha outro arquivo ou use a demonstração.'); });
+  q('#own-goals').addEventListener('input', () => updateResultControls()); q('#rival-goals').addEventListener('input', () => updateResultControls());
+  q('#dispute-note').addEventListener('input', () => { q('#send-note').disabled = Boolean(duel.note) || q('#dispute-note').value.trim().length < 10; });
+  q('#admin-choice').addEventListener('change', updateAdminControls); q('#admin-reason').addEventListener('input', updateAdminControls);
+  q('#game-search').addEventListener('input', () => { if (page !== 'home') navigate('home', false); filterGames(); });
+  window.addEventListener('popstate', () => navigate(location.hash.slice(1) || 'home', false));
+  window.addEventListener('hashchange', () => { const target = location.hash.slice(1) || 'home'; if (target !== page) navigate(target); });
+  window.addEventListener('pagehide', () => { if (proofUrl) URL.revokeObjectURL(proofUrl); });
+  navigate(location.hash.slice(1) || 'home', false);
+})();
+
+</script>
+</body>
+</html>
