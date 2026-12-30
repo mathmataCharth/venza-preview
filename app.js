@@ -206,7 +206,7 @@
   function navigate(destination, focus = true) {
     page = ['home', 'duel'].includes(destination) || hub.validRoute(destination) ? destination : 'home';
     if (page === 'duel' && !confrontation) page = 'mygames';
-    if (location.hash !== '#' + page) history.pushState(null, '', '#' + page);
+    if (location.hash !== '#' + page) { const nextUrl = new URL(location.href); nextUrl.hash = page; history.pushState(null, '', nextUrl.href); }
     render();
     if (focus) {
       if (page === 'home' || page === 'duel') { q(page === 'home' ? '#home-title' : '#duel-title').focus(); window.scrollTo(0, 0); }
